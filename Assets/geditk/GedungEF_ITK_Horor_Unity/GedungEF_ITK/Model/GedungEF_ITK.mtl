@@ -1,0 +1,558 @@
+newmtl Dinding_Putih
+Ka 0.1 0.1 0.1
+Kd 0.930 0.910 0.860
+Ks 0.1 0.1 0.1
+Ns 40
+d 1.0
+illum 2
+
+newmtl Dinding_Luar
+Ka 0.1 0.1 0.1
+Kd 0.950 0.950 0.940
+Ks 0.1 0.1 0.1
+Ns 30
+d 1.0
+illum 2
+
+newmtl Plafon
+Ka 0.1 0.1 0.1
+Kd 0.970 0.970 0.960
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.0
+illum 2
+
+newmtl Beton
+Ka 0.1 0.1 0.1
+Kd 0.620 0.620 0.600
+Ks 0.1 0.1 0.1
+Ns 50
+d 1.0
+illum 2
+
+newmtl ACP_Abu
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 100
+d 1.0
+illum 2
+map_Kd acp_abu.png
+
+newmtl ACP_Tosca
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 110
+d 1.0
+illum 2
+map_Kd acp_tosca.png
+
+newmtl Tosca_Gedung
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 110
+d 1.0
+illum 2
+map_Kd tosca_gedung.png
+
+newmtl Tosca_Frame
+Ka 0.1 0.1 0.1
+Kd 0.060 0.550 0.560
+Ks 0.1 0.1 0.1
+Ns 110
+d 1.0
+illum 2
+
+newmtl Huruf_Gelap
+Ka 0.1 0.1 0.1
+Kd 0.200 0.220 0.250
+Ks 0.1 0.1 0.1
+Ns 90
+d 1.0
+illum 2
+
+newmtl Atap_Metal
+Ka 0.1 0.1 0.1
+Kd 0.740 0.760 0.780
+Ks 0.1 0.1 0.1
+Ns 90
+d 1.0
+illum 2
+
+newmtl Kaca
+Ka 0.1 0.1 0.1
+Kd 0.700 0.820 0.880
+Ks 0.1 0.1 0.1
+Ns 200
+d 0.28
+illum 2
+
+newmtl Kaca_Gelap
+Ka 0.1 0.1 0.1
+Kd 0.100 0.140 0.180
+Ks 0.1 0.1 0.1
+Ns 200
+d 0.7
+illum 2
+
+newmtl Frame_Putih
+Ka 0.1 0.1 0.1
+Kd 0.960 0.960 0.960
+Ks 0.1 0.1 0.1
+Ns 70
+d 1.0
+illum 2
+
+newmtl Kayu_Pintu
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 80
+d 1.0
+illum 2
+map_Kd kayu_pintu.png
+
+newmtl Stainless
+Ka 0.1 0.1 0.1
+Kd 0.860 0.860 0.880
+Ks 0.1 0.1 0.1
+Ns 160
+d 1.0
+illum 2
+
+newmtl Lantai_Atrium
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 180
+d 1.0
+illum 2
+map_Kd lantai_atrium.png
+
+newmtl Lantai_Keramik
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 170
+d 1.0
+illum 2
+map_Kd lantai_keramik.png
+
+newmtl Lantai_WC
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 110
+d 1.0
+illum 2
+map_Kd lantai_wc.png
+
+newmtl Marmer_WC
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 130
+d 1.0
+illum 2
+map_Kd marmer_wc.png
+
+newmtl Mozaik
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 150
+d 1.0
+illum 2
+map_Kd mozaik.png
+
+newmtl Plint_Hitam
+Ka 0.1 0.1 0.1
+Kd 0.070 0.070 0.080
+Ks 0.1 0.1 0.1
+Ns 170
+d 1.0
+illum 2
+
+newmtl Granit_Tangga
+Ka 0.1 0.1 0.1
+Kd 0.300 0.310 0.330
+Ks 0.1 0.1 0.1
+Ns 150
+d 1.0
+illum 2
+
+newmtl Granit_Hitam
+Ka 0.1 0.1 0.1
+Kd 0.060 0.060 0.070
+Ks 0.1 0.1 0.1
+Ns 180
+d 1.0
+illum 2
+
+newmtl Lampu
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 0.960
+Ks 0.1 0.1 0.1
+Ns 50
+d 1.0
+illum 2
+Ke 1.00 1.00 0.96
+
+newmtl Exit_Hijau
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 50
+d 1.0
+illum 2
+Ke 1.00 1.00 1.00
+map_Kd exit.png
+
+newmtl Papan_Nama
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 50
+d 1.0
+illum 2
+map_Kd papan_nama.png
+
+newmtl Papan_Toilet
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 50
+d 1.0
+illum 2
+map_Kd papan_toilet.png
+
+newmtl Tanda_APAR
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 50
+d 1.0
+illum 2
+map_Kd tanda_apar.png
+
+newmtl Kursi_Biru
+Ka 0.1 0.1 0.1
+Kd 0.120 0.220 0.620
+Ks 0.1 0.1 0.1
+Ns 80
+d 1.0
+illum 2
+
+newmtl Kursi_Lipat
+Ka 0.1 0.1 0.1
+Kd 0.070 0.070 0.080
+Ks 0.1 0.1 0.1
+Ns 100
+d 1.0
+illum 2
+
+newmtl Kursi_Merah
+Ka 0.1 0.1 0.1
+Kd 0.550 0.070 0.080
+Ks 0.1 0.1 0.1
+Ns 80
+d 1.0
+illum 2
+
+newmtl Meja_Lipat
+Ka 0.1 0.1 0.1
+Kd 0.930 0.930 0.920
+Ks 0.1 0.1 0.1
+Ns 90
+d 1.0
+illum 2
+
+newmtl Besi_Hitam
+Ka 0.1 0.1 0.1
+Kd 0.120 0.120 0.130
+Ks 0.1 0.1 0.1
+Ns 110
+d 1.0
+illum 2
+
+newmtl Besi_Abu
+Ka 0.1 0.1 0.1
+Kd 0.550 0.560 0.580
+Ks 0.1 0.1 0.1
+Ns 110
+d 1.0
+illum 2
+
+newmtl Papan_Tulis
+Ka 0.1 0.1 0.1
+Kd 0.980 0.980 0.980
+Ks 0.1 0.1 0.1
+Ns 190
+d 1.0
+illum 2
+
+newmtl Aluminium
+Ka 0.1 0.1 0.1
+Kd 0.760 0.770 0.790
+Ks 0.1 0.1 0.1
+Ns 130
+d 1.0
+illum 2
+
+newmtl Layar_Proyektor
+Ka 0.1 0.1 0.1
+Kd 0.970 0.970 0.970
+Ks 0.1 0.1 0.1
+Ns 30
+d 1.0
+illum 2
+
+newmtl Kayu_Meja
+Ka 0.1 0.1 0.1
+Kd 0.800 0.680 0.520
+Ks 0.1 0.1 0.1
+Ns 80
+d 1.0
+illum 2
+
+newmtl Plastik_Hitam
+Ka 0.1 0.1 0.1
+Kd 0.060 0.060 0.070
+Ks 0.1 0.1 0.1
+Ns 110
+d 1.0
+illum 2
+
+newmtl AC_Putih
+Ka 0.1 0.1 0.1
+Kd 0.950 0.950 0.950
+Ks 0.1 0.1 0.1
+Ns 90
+d 1.0
+illum 2
+
+newmtl AC_Outdoor
+Ka 0.1 0.1 0.1
+Kd 0.800 0.810 0.820
+Ks 0.1 0.1 0.1
+Ns 70
+d 1.0
+illum 2
+
+newmtl Saklar_Putih
+Ka 0.1 0.1 0.1
+Kd 0.970 0.970 0.960
+Ks 0.1 0.1 0.1
+Ns 110
+d 1.0
+illum 2
+
+newmtl Porselen
+Ka 0.1 0.1 0.1
+Kd 0.980 0.980 0.980
+Ks 0.1 0.1 0.1
+Ns 190
+d 1.0
+illum 2
+
+newmtl Cermin
+Ka 0.1 0.1 0.1
+Kd 0.800 0.860 0.900
+Ks 0.1 0.1 0.1
+Ns 204
+d 1.0
+illum 2
+
+newmtl Partisi_WC
+Ka 0.1 0.1 0.1
+Kd 0.860 0.810 0.720
+Ks 0.1 0.1 0.1
+Ns 90
+d 1.0
+illum 2
+
+newmtl Ember_Biru
+Ka 0.1 0.1 0.1
+Kd 0.100 0.350 0.780
+Ks 0.1 0.1 0.1
+Ns 110
+d 1.0
+illum 2
+
+newmtl Galon_Biru
+Ka 0.1 0.1 0.1
+Kd 0.300 0.580 0.900
+Ks 0.1 0.1 0.1
+Ns 190
+d 0.75
+illum 2
+
+newmtl Sampah_Kuning
+Ka 0.1 0.1 0.1
+Kd 0.960 0.780 0.080
+Ks 0.1 0.1 0.1
+Ns 90
+d 1.0
+illum 2
+
+newmtl Rangka_Baja
+Ka 0.1 0.1 0.1
+Kd 0.950 0.950 0.950
+Ks 0.1 0.1 0.1
+Ns 90
+d 1.0
+illum 2
+
+newmtl Polikarbonat
+Ka 0.1 0.1 0.1
+Kd 0.620 0.620 0.900
+Ks 0.1 0.1 0.1
+Ns 190
+d 0.45
+illum 2
+
+newmtl APAR_Merah
+Ka 0.1 0.1 0.1
+Kd 0.800 0.050 0.050
+Ks 0.1 0.1 0.1
+Ns 130
+d 1.0
+illum 2
+
+newmtl Rumput
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 20
+d 1.0
+illum 2
+map_Kd rumput.png
+
+newmtl Paving
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 34
+d 1.0
+illum 2
+map_Kd paving.png
+map_Bump paving_normal.png
+
+newmtl Aspal
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 34
+d 1.0
+illum 2
+map_Kd aspal.png
+map_Bump aspal_normal.png
+
+newmtl Daun
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 30
+d 1.0
+illum 2
+map_Kd daun.png
+
+newmtl Batang
+Ka 0.1 0.1 0.1
+Kd 0.360 0.260 0.170
+Ks 0.1 0.1 0.1
+Ns 30
+d 1.0
+illum 2
+
+newmtl Papan_Hijau
+Ka 0.1 0.1 0.1
+Kd 0.080 0.450 0.280
+Ks 0.1 0.1 0.1
+Ns 70
+d 1.0
+illum 2
+
+newmtl Cat_Marka
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 70
+d 1.0
+illum 2
+map_Kd cat_marka.png
+
+newmtl Median_Cat
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 50
+d 1.0
+illum 2
+map_Kd beton_cat.png
+
+newmtl Kanstin
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 40
+d 1.0
+illum 2
+map_Kd beton.png
+map_Bump beton_normal.png
+
+newmtl Penahan_Roda
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 50
+d 1.0
+illum 2
+map_Kd penahan_roda.png
+
+newmtl Noda_Oli
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 130
+d 0.97
+illum 2
+map_Kd noda_oli.png
+
+newmtl Panah_Lurus
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 70
+d 0.97
+illum 2
+map_Kd panah_lurus.png
+
+newmtl Panah_Belok
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 70
+d 0.97
+illum 2
+map_Kd panah_belok.png
+
+newmtl Papan_Parkir
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.1 0.1 0.1
+Ns 50
+d 1.0
+illum 2
+map_Kd papan_parkir.png
+
+newmtl Penanda
+Ka 0.1 0.1 0.1
+Kd 1.000 0.000 1.000
+Ks 0.1 0.1 0.1
+Ns 50
+d 0.0
+illum 2
+

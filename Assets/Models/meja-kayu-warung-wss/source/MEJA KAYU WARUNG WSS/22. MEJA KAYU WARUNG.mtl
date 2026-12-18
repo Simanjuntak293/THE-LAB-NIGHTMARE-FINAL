@@ -1,0 +1,22 @@
+#
+## Alias OBJ Material File
+# Exported from SketchUp, (c) 2000-2012 Trimble Navigation Limited
+
+newmtl Wood_Floor
+Ka 0.000000 0.000000 0.000000
+Kd 0.607843 0.411765 0.239216
+Ks 0.330000 0.330000 0.330000
+map_Kd 22. MEJA KAYU WARUNG/Wood_Floor.jpg
+
+newmtl Pine_Knotty_Wooden_Texture_for_Logo_Design
+Ka 0.000000 0.000000 0.000000
+Kd 0.800000 0.509804 0.203922
+Ks 0.330000 0.330000 0.330000
+map_Kd 22. MEJA KAYU WARUNG/Pine_Knotty_Wooden_Texture_for_Logo_Design.jpg
+
+newmtl URBAN_HARDWOODS_1
+Ka 0.000000 0.000000 0.000000
+Kd 0.752941 0.525490 0.258824
+Ks 0.330000 0.330000 0.330000
+map_Kd 22. MEJA KAYU WARUNG/URBAN_HARDWOODS_1.jpg
+

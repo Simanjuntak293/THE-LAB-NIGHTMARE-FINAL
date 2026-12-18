@@ -1,0 +1,3451 @@
+[
+ {
+  "jenis": "monitor",
+  "ruang": "L1_L1_Lobi",
+  "x": 6.425,
+  "y": 1.1,
+  "z": -7.497,
+  "hadap_x": 0.0,
+  "hadap_z": 1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_L1_Lobi",
+  "x": 6.425,
+  "y": 1.1,
+  "z": -7.225,
+  "hadap_x": 0.0,
+  "hadap_z": 1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R101",
+  "x": 19.925,
+  "y": 0.9,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R101",
+  "x": 19.925,
+  "y": 0.9,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R101",
+  "x": 24.273,
+  "y": 0.8,
+  "z": -3.025,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R101",
+  "x": 24.0,
+  "y": 0.8,
+  "z": -3.025,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R101",
+  "x": 24.273,
+  "y": 0.8,
+  "z": -5.125,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R101",
+  "x": 24.0,
+  "y": 0.8,
+  "z": -5.125,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R102",
+  "x": 30.273,
+  "y": 0.8,
+  "z": -4.075,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R102",
+  "x": 30.0,
+  "y": 0.8,
+  "z": -4.075,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R102",
+  "x": 30.273,
+  "y": 0.8,
+  "z": -6.025,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R102",
+  "x": 30.0,
+  "y": 0.8,
+  "z": -6.025,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R103",
+  "x": 32.575,
+  "y": 0.9,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R103",
+  "x": 32.575,
+  "y": 0.9,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R103",
+  "x": 36.273,
+  "y": 0.9,
+  "z": -7.275,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R103",
+  "x": 36.0,
+  "y": 0.9,
+  "z": -7.275,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R104",
+  "x": 45.075,
+  "y": 0.9,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R104",
+  "x": 45.075,
+  "y": 0.9,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R104",
+  "x": 49.273,
+  "y": 0.8,
+  "z": -5.425,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R104",
+  "x": 49.0,
+  "y": 0.8,
+  "z": -5.425,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R105",
+  "x": 55.673,
+  "y": 0.9,
+  "z": -4.375,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R105",
+  "x": 55.4,
+  "y": 0.9,
+  "z": -4.375,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R105",
+  "x": 55.673,
+  "y": 0.9,
+  "z": -6.975,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R105",
+  "x": 55.4,
+  "y": 0.9,
+  "z": -6.975,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R105",
+  "x": 55.673,
+  "y": 0.9,
+  "z": -7.775,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R105",
+  "x": 55.4,
+  "y": 0.9,
+  "z": -7.775,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R105",
+  "x": 55.673,
+  "y": 0.9,
+  "z": -8.575,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R105",
+  "x": 55.4,
+  "y": 0.9,
+  "z": -8.575,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R105",
+  "x": 55.673,
+  "y": 0.9,
+  "z": -10.525,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R105",
+  "x": 55.4,
+  "y": 0.9,
+  "z": -10.525,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R107",
+  "x": 3.468,
+  "y": 0.75,
+  "z": -37.575,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R107",
+  "x": 3.741,
+  "y": 0.75,
+  "z": -37.575,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R107",
+  "x": 6.469,
+  "y": 0.75,
+  "z": -37.575,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L1_R107",
+  "x": 6.741,
+  "y": 0.75,
+  "z": -37.575,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R201",
+  "x": 46.225,
+  "y": 5.1,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R201",
+  "x": 46.225,
+  "y": 5.1,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R202",
+  "x": 31.375,
+  "y": 5.1,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R202",
+  "x": 31.375,
+  "y": 5.1,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R202",
+  "x": 33.675,
+  "y": 5.1,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R202",
+  "x": 33.675,
+  "y": 5.1,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R202",
+  "x": 36.273,
+  "y": 5.0,
+  "z": -3.575,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R202",
+  "x": 36.0,
+  "y": 5.0,
+  "z": -3.575,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R203",
+  "x": 20.675,
+  "y": 5.1,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R203",
+  "x": 20.675,
+  "y": 5.1,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R203",
+  "x": 30.273,
+  "y": 5.0,
+  "z": -4.075,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R203",
+  "x": 30.0,
+  "y": 5.0,
+  "z": -4.075,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R204",
+  "x": 14.272,
+  "y": 5.1,
+  "z": -5.475,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R204",
+  "x": 14.0,
+  "y": 5.1,
+  "z": -5.475,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R205",
+  "x": 3.468,
+  "y": 4.95,
+  "z": -25.975,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R205",
+  "x": 3.741,
+  "y": 4.95,
+  "z": -25.975,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R205",
+  "x": 3.468,
+  "y": 4.95,
+  "z": -23.975,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R205",
+  "x": 3.741,
+  "y": 4.95,
+  "z": -23.975,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R205",
+  "x": 6.469,
+  "y": 4.95,
+  "z": -25.975,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R205",
+  "x": 6.741,
+  "y": 4.95,
+  "z": -25.975,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R206",
+  "x": 5.375,
+  "y": 5.1,
+  "z": -34.527,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R206",
+  "x": 5.375,
+  "y": 5.1,
+  "z": -34.8,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R_Teknisi",
+  "x": 3.425,
+  "y": 4.95,
+  "z": -3.468,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R_Teknisi",
+  "x": 3.425,
+  "y": 4.95,
+  "z": -3.741,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R_Teknisi",
+  "x": 5.425,
+  "y": 4.95,
+  "z": -3.468,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R_Teknisi",
+  "x": 5.425,
+  "y": 4.95,
+  "z": -3.741,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R_Teknisi",
+  "x": 3.425,
+  "y": 4.95,
+  "z": -6.469,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R_Teknisi",
+  "x": 3.425,
+  "y": 4.95,
+  "z": -6.741,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R_Teknisi",
+  "x": 5.425,
+  "y": 4.95,
+  "z": -6.469,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R_Teknisi",
+  "x": 5.425,
+  "y": 4.95,
+  "z": -6.741,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R301",
+  "x": 55.673,
+  "y": 9.3,
+  "z": -4.575,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R301",
+  "x": 55.4,
+  "y": 9.3,
+  "z": -4.575,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R301",
+  "x": 55.673,
+  "y": 9.3,
+  "z": -10.175,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R301",
+  "x": 55.4,
+  "y": 9.3,
+  "z": -10.175,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 43.975,
+  "y": 9.3,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 43.975,
+  "y": 9.3,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 44.775,
+  "y": 9.3,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 44.775,
+  "y": 9.3,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 47.975,
+  "y": 9.3,
+  "z": -2.078,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 47.975,
+  "y": 9.3,
+  "z": -2.35,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 49.273,
+  "y": 9.2,
+  "z": -6.725,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 49.0,
+  "y": 9.2,
+  "z": -6.725,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 44.675,
+  "y": 9.15,
+  "z": -4.528,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 44.675,
+  "y": 9.15,
+  "z": -4.8,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 45.425,
+  "y": 9.15,
+  "z": -4.528,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 45.425,
+  "y": 9.15,
+  "z": -4.8,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 46.175,
+  "y": 9.15,
+  "z": -4.528,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 46.175,
+  "y": 9.15,
+  "z": -4.8,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 46.925,
+  "y": 9.15,
+  "z": -4.528,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 46.925,
+  "y": 9.15,
+  "z": -4.8,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 44.675,
+  "y": 9.15,
+  "z": -6.927,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 44.675,
+  "y": 9.15,
+  "z": -7.2,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 45.425,
+  "y": 9.15,
+  "z": -6.927,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 45.425,
+  "y": 9.15,
+  "z": -7.2,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 46.175,
+  "y": 9.15,
+  "z": -6.927,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 46.175,
+  "y": 9.15,
+  "z": -7.2,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R302",
+  "x": 46.925,
+  "y": 9.15,
+  "z": -6.927,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R302",
+  "x": 46.925,
+  "y": 9.15,
+  "z": -7.2,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 31.775,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 33.025,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 34.275,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R303",
+  "x": 35.525,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 25.775,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 27.025,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 28.275,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R304",
+  "x": 29.525,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -2.969,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -3.24,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -4.619,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -4.891,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -6.269,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -6.541,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -7.919,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -8.191,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 19.775,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 21.025,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 22.275,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -9.569,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R305",
+  "x": 23.525,
+  "y": 9.15,
+  "z": -9.84,
+  "hadap_x": 0.0,
+  "hadap_z": -1.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R308",
+  "x": 2.369,
+  "y": 9.15,
+  "z": -42.25,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R308",
+  "x": 2.641,
+  "y": 9.15,
+  "z": -42.25,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R308",
+  "x": 2.369,
+  "y": 9.15,
+  "z": -39.1,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R308",
+  "x": 2.641,
+  "y": 9.15,
+  "z": -39.1,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L3_R308",
+  "x": 2.369,
+  "y": 9.15,
+  "z": -35.95,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L3_R308",
+  "x": 2.641,
+  "y": 9.15,
+  "z": -35.95,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R101",
+  "x": 21.375,
+  "y": 0.0,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R101",
+  "x": 21.375,
+  "y": 0.0,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R101",
+  "x": 20.275,
+  "y": 0.0,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R101",
+  "x": 21.375,
+  "y": 0.0,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R101",
+  "x": 21.375,
+  "y": 0.0,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R102",
+  "x": 27.375,
+  "y": 0.0,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R102",
+  "x": 27.375,
+  "y": 0.0,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R102",
+  "x": 26.275,
+  "y": 0.0,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R102",
+  "x": 27.375,
+  "y": 0.0,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R102",
+  "x": 27.375,
+  "y": 0.0,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R103",
+  "x": 32.7,
+  "y": 0.0,
+  "z": -8.85,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R103",
+  "x": 33.3,
+  "y": 0.0,
+  "z": -8.85,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R103",
+  "x": 33.9,
+  "y": 0.0,
+  "z": -8.85,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R103",
+  "x": 34.5,
+  "y": 0.0,
+  "z": -8.85,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R104",
+  "x": 45.975,
+  "y": 0.0,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R104",
+  "x": 45.975,
+  "y": 0.0,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R104",
+  "x": 47.075,
+  "y": 0.0,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R104",
+  "x": 47.075,
+  "y": 0.0,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R104",
+  "x": 44.875,
+  "y": 0.0,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R104",
+  "x": 45.975,
+  "y": 0.0,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R104",
+  "x": 45.975,
+  "y": 0.0,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R104",
+  "x": 47.075,
+  "y": 0.0,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R104",
+  "x": 47.075,
+  "y": 0.0,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R105",
+  "x": 51.9,
+  "y": 0.0,
+  "z": -8.85,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R105",
+  "x": 52.5,
+  "y": 0.0,
+  "z": -8.85,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R105",
+  "x": 53.1,
+  "y": 0.0,
+  "z": -8.85,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L1_R105",
+  "x": 53.7,
+  "y": 0.0,
+  "z": -8.85,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 44.875,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 45.975,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 45.975,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 48.175,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 48.175,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 49.275,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 50.375,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 50.375,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 51.475,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 51.475,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 52.575,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 52.575,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 53.675,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 53.675,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 44.875,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 45.975,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 45.975,
+  "y": 4.2,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 47.075,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 48.175,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 48.175,
+  "y": 4.2,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 49.275,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 50.375,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 50.375,
+  "y": 4.2,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 51.475,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 51.475,
+  "y": 4.2,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 52.575,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 52.575,
+  "y": 4.2,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 53.675,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R201",
+  "x": 53.675,
+  "y": 4.2,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R202",
+  "x": 33.375,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R202",
+  "x": 33.375,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R202",
+  "x": 32.275,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R202",
+  "x": 33.375,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R202",
+  "x": 33.375,
+  "y": 4.2,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 21.375,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 22.475,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 22.475,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 23.575,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 23.575,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 24.675,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 26.875,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 27.975,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 22.475,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 23.575,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 23.445,
+  "y": 4.2,
+  "z": -10.345,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 24.555,
+  "y": 4.2,
+  "z": -10.345,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 25.655,
+  "y": 4.2,
+  "z": -10.345,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R203",
+  "x": 26.745,
+  "y": 4.2,
+  "z": -10.345,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R204",
+  "x": 11.375,
+  "y": 4.2,
+  "z": -3.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R204",
+  "x": 11.375,
+  "y": 4.2,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R204",
+  "x": 10.275,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R204",
+  "x": 11.375,
+  "y": 4.2,
+  "z": -6.625,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R204",
+  "x": 11.375,
+  "y": 4.2,
+  "z": -9.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R206",
+  "x": 3.425,
+  "y": 4.2,
+  "z": -37.525,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R206",
+  "x": 3.425,
+  "y": 4.2,
+  "z": -36.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R206",
+  "x": 5.825,
+  "y": 4.2,
+  "z": -36.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R206",
+  "x": 6.625,
+  "y": 4.2,
+  "z": -37.525,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R206",
+  "x": 9.025,
+  "y": 4.2,
+  "z": -37.525,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R206",
+  "x": 6.625,
+  "y": 4.2,
+  "z": -36.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L2_R206",
+  "x": 9.025,
+  "y": 4.2,
+  "z": -36.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 50.975,
+  "y": 8.4,
+  "z": -5.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 52.075,
+  "y": 8.4,
+  "z": -3.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 52.075,
+  "y": 8.4,
+  "z": -5.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 53.725,
+  "y": 8.4,
+  "z": -3.025,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 53.725,
+  "y": 8.4,
+  "z": -5.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 50.975,
+  "y": 8.4,
+  "z": -6.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 52.075,
+  "y": 8.4,
+  "z": -6.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 52.075,
+  "y": 8.4,
+  "z": -8.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 53.725,
+  "y": 8.4,
+  "z": -6.425,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R301",
+  "x": 53.725,
+  "y": 8.4,
+  "z": -8.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R302",
+  "x": 45.325,
+  "y": 8.4,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R302",
+  "x": 46.075,
+  "y": 8.4,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R302",
+  "x": 46.825,
+  "y": 8.4,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R302",
+  "x": 44.575,
+  "y": 8.4,
+  "z": -8.225,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R302",
+  "x": 45.325,
+  "y": 8.4,
+  "z": -8.225,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R302",
+  "x": 46.075,
+  "y": 8.4,
+  "z": -8.225,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R302",
+  "x": 46.825,
+  "y": 8.4,
+  "z": -8.225,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 3.075,
+  "y": 8.4,
+  "z": -3.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 4.675,
+  "y": 8.4,
+  "z": -3.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 6.275,
+  "y": 8.4,
+  "z": -3.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 7.875,
+  "y": 8.4,
+  "z": -3.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 9.475,
+  "y": 8.4,
+  "z": -3.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 11.075,
+  "y": 8.4,
+  "z": -3.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 12.675,
+  "y": 8.4,
+  "z": -3.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 4.675,
+  "y": 8.4,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 6.275,
+  "y": 8.4,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 7.875,
+  "y": 8.4,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 9.475,
+  "y": 8.4,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 11.075,
+  "y": 8.4,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 12.675,
+  "y": 8.4,
+  "z": -5.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 3.075,
+  "y": 8.4,
+  "z": -7.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 4.675,
+  "y": 8.4,
+  "z": -7.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 6.275,
+  "y": 8.4,
+  "z": -7.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 7.875,
+  "y": 8.4,
+  "z": -7.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 9.475,
+  "y": 8.4,
+  "z": -7.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 11.075,
+  "y": 8.4,
+  "z": -7.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 12.675,
+  "y": 8.4,
+  "z": -7.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 3.075,
+  "y": 8.4,
+  "z": -9.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 4.675,
+  "y": 8.4,
+  "z": -9.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 6.275,
+  "y": 8.4,
+  "z": -9.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 7.875,
+  "y": 8.4,
+  "z": -9.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R306",
+  "x": 9.475,
+  "y": 8.4,
+  "z": -9.825,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 3.825,
+  "y": 8.4,
+  "z": -26.325,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 3.825,
+  "y": 8.4,
+  "z": -24.725,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 3.825,
+  "y": 8.4,
+  "z": -21.525,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 3.825,
+  "y": 8.4,
+  "z": -19.925,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 5.825,
+  "y": 8.4,
+  "z": -24.725,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 7.825,
+  "y": 8.4,
+  "z": -26.325,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 7.825,
+  "y": 8.4,
+  "z": -24.725,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 7.825,
+  "y": 8.4,
+  "z": -19.925,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 9.825,
+  "y": 8.4,
+  "z": -26.325,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 9.825,
+  "y": 8.4,
+  "z": -24.725,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 9.825,
+  "y": 8.4,
+  "z": -21.525,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "kursi",
+  "ruang": "L3_R307",
+  "x": 9.825,
+  "y": 8.4,
+  "z": -19.925,
+  "hadap_x": 0.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 6.94,
+  "y": 0.75,
+  "z": -43.1,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 7.46,
+  "y": 0.75,
+  "z": -43.1,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 6.94,
+  "y": 0.75,
+  "z": -42.35,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 7.46,
+  "y": 0.75,
+  "z": -42.35,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 6.94,
+  "y": 0.75,
+  "z": -41.6,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 7.46,
+  "y": 0.75,
+  "z": -41.6,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 6.94,
+  "y": 0.75,
+  "z": -40.85,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 7.46,
+  "y": 0.75,
+  "z": -40.85,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 6.94,
+  "y": 0.75,
+  "z": -40.1,
+  "hadap_x": -1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L1_R108",
+  "x": 7.46,
+  "y": 0.75,
+  "z": -40.1,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "monitor",
+  "ruang": "L2_R205",
+  "x": 6.469,
+  "y": 4.95,
+  "z": -23.975,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0
+ },
+ {
+  "jenis": "keyboard",
+  "ruang": "L2_R205",
+  "x": 6.741,
+  "y": 4.95,
+  "z": -23.975,
+  "hadap_x": 1.0,
+  "hadap_z": 0.0,
+  "panjang": 0.44
+ }
+]

@@ -1,0 +1,115 @@
+<size=86><b><color=#E8261F>THE LAB NIGHTMARE</color></b></size>
+<size=30><color=#9A9AA0>Game horor orang pertama berlatar Gedung E, Gedung F & Lab Terpadu 2
+Institut Teknologi Kalimantan</color></size>
+
+
+
+<size=34><b><color=#E8261F>PENGEMBANG</color></b></size>
+<size=40><b>Brian Frisco Simanjuntak</b></size>
+Informatika  ·  11241019
+Desain game, pemrograman, level design
+
+
+
+<size=34><b><color=#E8261F>ASET UNITY ASSET STORE</color></b></size>
+<b>Free Wood Door Pack</b> — pintu kayu & suara pintu
+<b>Locker</b> — loker tempat bersembunyi
+<b>Keypad Free</b> — LucaCe (Navarone)  ·  model & suara keypad
+<b>Bodyguards</b> — karakter satpam
+<b>Chair</b> — MarioParadiso
+<b>Crosshairs</b> — OccaSoftware
+
+
+
+<size=34><b><color=#E8261F>MODEL 3D (SKETCHFAB & LAINNYA)</color></b></size>
+<b>Model Gedung ITK</b> (gedung abu-abu di sekitar kampus) — Bang Junior
+<b>The Shepbird</b> — monster (di-rig & dianimasikan ulang di Blender)
+<b>2016 Volkswagen Golf GTI Clubsport MK7</b> — mobil parkir
+<b>Motorcycle SZH2I2</b> — motor
+<b>Coca-Cola Refrigerator</b> — kulkas & etalase
+<b>Fence Concrete</b> — pagar beton
+<b>Meja Kayu Warung</b> — meja warung
+<b>Modern Parking Area</b> — area parkir
+<b>Chemistry Lab Table</b> — meja lab kimia
+<b>Green Trash Bin</b> — tong sampah
+<b>Lab Chair</b>  ·  <b>Keyboard</b>  ·  <b>PC Screen Monitor</b> — perabot lab komputer
+<b>Erlenmeyer Potion Shape</b> — erlenmeyer
+<b>Fire Extinguisher</b> — APAR
+<b>Fuel Can</b> — jeriken bensin
+<b>Motorcycle Key</b> — kunci motor
+<b>Laptop Set</b> — laptop
+<b>Keycard</b>  ·  <b>Keypad</b> — kartu akses & panel kunci kelas
+<b>Toilet</b>  ·  <b>Urinal</b> — perlengkapan toilet
+<b>Hospital Room</b> & properti rumah sakit — jam dinding, tanda exit, lemari, tiang, ubin
+<b>Desk Table</b> — meja
+<b>Futuristic Clothes Man (T-Posed)</b> — karakter
+<b>White Board</b> — papan tulis
+<b>Whiteboard Eraser</b> (arsip) — lampu gantung
+<b>Edding 300 Marker</b> (CGTrader) — spidol
+<b>Air Conditioner</b>  ·  <b>Projector</b> — AC & proyektor kelas
+<b>M9 Beretta</b> — pistol
+<b>Paper</b> — Rosanna Faulkner (Sketchfab, CC BY 4.0) — kertas catatan
+<size=24><color=#9A9AA0>Hak cipta setiap model tetap milik pembuatnya masing-masing.</color></size>
+
+
+
+<size=34><b><color=#E8261F>AUDIO</color></b></size>
+<b>Heartbeat Sound</b>  ·  <b>Slow Cinematic Clock Ticking</b>  ·  <b>Epic Dragon Roar</b> — Dragon Studio (Pixabay)
+<b>Breathe In Breathe Out</b> — freesound_community (Pixabay)
+<b>Heart and Breath Suspense</b> — VoiceBosch (Pixabay)
+<b>Unstable Ambient Drone | Dark Ambient</b> — musik menu
+Suara keypad — Keypad Free  ·  Suara pintu — Free Wood Door Pack
+<b>Estintor</b> — u_g0akwz8ml1 (Pixabay) — suara semprotan APAR
+<b>Heart Monitor Beep</b> — Universfield (Pixabay) — bunyi monitor rumah sakit
+<b>Footsteps Male</b> — u_xg7ssi08yr (Pixabay) — langkah kaki pemain & satpam
+
+
+
+<size=34><b><color=#E8261F>VIDEO & GAMBAR</color></b></size>
+Video di proyektor kelas — klip pendek dari TikTok
+
+<size=28><b>Kreator video TikTok</b></size>
+<b>@damnmanitscrzy</b>  <size=22><color=#9A9AA0>tiktok.com/@damnmanitscrzy/video/7661087453452733704</color></size>
+<b>@mangdapa135</b>  <size=22><color=#9A9AA0>tiktok.com/@mangdapa135/video/7654071006608248065</color></size>
+<b>@kemlu_ri</b>  <size=22><color=#9A9AA0>tiktok.com/@kemlu_ri/video/7166857784066116866</color></size>
+<b>@komikaberkomedi</b>  <size=22><color=#9A9AA0>tiktok.com/@komikaberkomedi/video/7419131781795859717</color></size>
+<b>@sibuntels</b>  <size=22><color=#9A9AA0>tiktok.com/@sibuntels/video/7631635830896856321</color></size>
+<b>@gunturrony</b>  <size=22><color=#9A9AA0>tiktok.com/@gunturrony/video/7440453759932648759</color></size>
+<b>@markamendurkemen</b>  <size=22><color=#9A9AA0>tiktok.com/@markamendurkemen/video/7468658199445654789</color></size>
+<b>@komedi_nakal</b>  <size=22><color=#9A9AA0>tiktok.com/@komedi_nakal/video/7491882339971239175</color></size>
+<b>@wardimt</b>  <size=22><color=#9A9AA0>tiktok.com/@wardimt/video/7497484693722467602</color></size>
+<b>@nxpoilindonesia</b>  <size=22><color=#9A9AA0>tiktok.com/@nxpoilindonesia/video/7431522150223219986</color></size>
+<b>@marlon.saidso</b>  <size=22><color=#9A9AA0>tiktok.com/@marlon.saidso/video/7546479024986443014</color></size>
+<b>@angdiks95</b>  <size=22><color=#9A9AA0>tiktok.com/@angdiks95/video/7569659206110858514</color></size>
+<b>@tenthousand.i</b>  <size=22><color=#9A9AA0>tiktok.com/@tenthousand.i/video/7682426611123146014</color></size>
+<b>@wow.aja_</b>  <size=22><color=#9A9AA0>tiktok.com/@wow.aja_/video/7415424637342862597</color></size>
+<b>@bi0666x</b>  <size=22><color=#9A9AA0>tiktok.com/@bi0666x/video/7632602462737779989</color></size>
+<b>@badaradise.id</b>  <size=22><color=#9A9AA0>tiktok.com/@badaradise.id/video/7479751003026230534</color></size>
+<b>@senjaamaniss</b>  <size=22><color=#9A9AA0>tiktok.com/@senjaamaniss/video/7317839956020317445</color></size>
+<b>@zakiee_music</b>  <size=22><color=#9A9AA0>tiktok.com/@zakiee_music/video/7591377567102307591</color></size>
+<b>@jefripradewa</b>  <size=22><color=#9A9AA0>tiktok.com/@jefripradewa/video/7309023810685078790</color></size>
+<b>@buatkamuketawa</b>  <size=22><color=#9A9AA0>tiktok.com/@buatkamuketawa/video/7157909485061754114</color></size>
+<b>@vallclownboy</b>  <size=22><color=#9A9AA0>tiktok.com/@vallclownboy/video/7320285672340933894</color></size>
+<b>@kiraedits223</b>  <size=22><color=#9A9AA0>tiktok.com/@kiraedits223/video/7616495160712563999</color></size>
+<b>@mtrang222</b>  <size=22><color=#9A9AA0>tiktok.com/@mtrang222/video/7600779085802900754</color></size>
+<b>@dih.gav</b>  <size=22><color=#9A9AA0>tiktok.com/@dih.gav/video/7625969687238544661</color></size>
+<b>@mewmeo062_</b>  <size=22><color=#9A9AA0>tiktok.com/@mewmeo062_/video/7554320467105058065</color></size>
+<b>@learnandtellsains</b>  <size=22><color=#9A9AA0>tiktok.com/@learnandtellsains/video/7389327063389424902</color></size>
+<b>@baldhei</b>  <size=22><color=#9A9AA0>tiktok.com/@baldhei/video/7647604942617857294</color></size>
+<b>@briefly_funny</b>  <size=22><color=#9A9AA0>tiktok.com/@briefly_funny/video/7322514299858029829</color></size>
+<b>@lathlebihbetter.id</b>  <size=22><color=#9A9AA0>tiktok.com/@lathlebihbetter.id/video/7661629806584319252</color></size>
+
+Gambar latar menu — ilustrasi lab komputer (Kompasiana)
+Font — Liberation Sans (TextMesh Pro)
+
+
+
+<size=34><b><color=#E8261F>TERIMA KASIH</color></b></size>
+Dosen pengampu & teman-teman Informatika ITK
+yang sudah mencoba dan memberi masukan
+
+
+
+<size=30><color=#9A9AA0>Dibuat untuk keperluan tugas kuliah — tidak untuk dijual.</color></size>
+
+<size=40><b><color=#E8261F>Terima kasih sudah bermain.</color></b></size>

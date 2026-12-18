@@ -1,0 +1,29 @@
+LABORATORIUM TERPADU 2 - ITK  (model 3D untuk Unity)
+=====================================================
+Dibuat dari foto & denah lantai 2/3 (g50.pdf). Skala 1 unit = 1 meter, Y-up.
+
+FILE
+- LabTerpadu2.obj + LabTerpadu2.mtl + acp_kuning.png + signage.png  -> import native Unity (tanpa package tambahan)
+- LabTerpadu2.glb                                                    -> alternatif (butuh package glTFast)
+- Editor/LabTerpadu2MaterialFix.cs                                   -> opsional, auto-fix material & collider
+
+CARA IMPORT (OBJ)
+1. Buat folder  Assets/LabTerpadu2/  lalu drag SEMUA file (obj, mtl, 2 png) ke dalamnya.
+2. Taruh LabTerpadu2MaterialFix.cs di  Assets/Editor/  SEBELUM import (atau klik kanan model > Reimport).
+3. Drag LabTerpadu2.obj ke Scene. Tiap bagian (Struktur, Dinding, Kaca_Jendela, Screen_Ornamen,
+   Fasad_Kuning, Louver, Railing, Interior_*, dst) jadi child object terpisah.
+4. Kalau material masih pink / kaca tidak transparan: Model > Inspector > tab Materials >
+   Extract Materials, lalu ganti shader ke URP/Lit (atau Standard) dan set kaca ke Transparent.
+
+CARA IMPORT (GLB)
+Package Manager > Add package by name: com.unity.cloud.gltfast  lalu drag LabTerpadu2.glb ke Assets.
+
+ISI MODEL
+- Sayap utama 72 m x 18 m (8 bay @ 9 m) + sayap utara 18 m x 45 m (L-shape), 3 lantai (L1 pilotis/parkir, L2, L3)
+- Mahkota ACP kuning miring di fasad depan, 9 kolom kuning, band slab putih
+- Screen diagonal abu-abu + ornamen motif di tiap bay lantai 2 & 3
+- Koridor louver (sayap utara), railing coklat + unit AC di balkon belakang
+- Interior: ruang lab (meja island), pintu, jendela, bangku koridor, APAR, tangga (L1-L3), pintu lift
+- Signage "LABORATORIUM TERPADU 2", bollard kuning-hitam, apron beton, rumput
+
+CATATAN: dimensi diperkirakan dari foto & denah (bukan ukuran as-built).

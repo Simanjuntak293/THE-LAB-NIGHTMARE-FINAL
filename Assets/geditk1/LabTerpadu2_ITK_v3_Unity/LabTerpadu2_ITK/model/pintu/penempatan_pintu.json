@@ -1,0 +1,1739 @@
+{
+ "gedung": "Laboratorium Terpadu 2 - Institut Teknologi Kalimantan",
+ "versi": 3,
+ "satuan": "meter",
+ "sumbu": "Y-up; utara denah = -Z",
+ "tinggi_antar_lantai": 4.2,
+ "jumlah_lantai": 3,
+ "catatan": "posisi = titik engsel (pintu ayun) / tepi luar daun (pintu lift). Daun membentang ke +X lokal. arahBuka (+1/-1) = tanda sudut buka supaya pintu mengayun ke dalam ruang tujuan.",
+ "pintu": [
+  {
+   "nama": "Pintu_L1_Samping_Barat",
+   "tipe": "kaca_ganda",
+   "ruang": "Pintu samping barat (bawah jembatan)",
+   "lantai": 1,
+   "posisi": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -13.6
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.9
+  },
+  {
+   "nama": "Pintu_L1_Samping_Barat_Daun2",
+   "tipe": "kaca_ganda_daun2",
+   "ruang": "Pintu samping barat (bawah jembatan)",
+   "lantai": 1,
+   "posisi": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -15.4
+   },
+   "rotasiY": 270,
+   "arahBuka": 1,
+   "lebar": 0.9
+  },
+  {
+   "nama": "Pintu_L1_L1_Loker",
+   "tipe": "kayu",
+   "ruang": "Ruang Loker dan Penitipan",
+   "lantai": 1,
+   "posisi": {
+    "x": 9.4,
+    "y": 0.0,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L1_R101",
+   "tipe": "ganda",
+   "ruang": "Ruang 101 Laboratorium Basah",
+   "lantai": 1,
+   "posisi": {
+    "x": 19.4,
+    "y": 0.0,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L1_R101_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "Ruang 101 Laboratorium Basah",
+   "lantai": 1,
+   "posisi": {
+    "x": 21.0,
+    "y": 0.0,
+    "z": -13.2
+   },
+   "rotasiY": 180,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L1_R102",
+   "tipe": "ganda",
+   "ruang": "Ruang 102 Laboratorium Basah",
+   "lantai": 1,
+   "posisi": {
+    "x": 25.4,
+    "y": 0.0,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L1_R102_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "Ruang 102 Laboratorium Basah",
+   "lantai": 1,
+   "posisi": {
+    "x": 27.0,
+    "y": 0.0,
+    "z": -13.2
+   },
+   "rotasiY": 180,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L1_R103",
+   "tipe": "kayu",
+   "ruang": "Ruang 103 Laboratorium Instrumen",
+   "lantai": 1,
+   "posisi": {
+    "x": 31.4,
+    "y": 0.0,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L1_R104",
+   "tipe": "ganda",
+   "ruang": "Ruang 104 Laboratorium Basah",
+   "lantai": 1,
+   "posisi": {
+    "x": 44.0,
+    "y": 0.0,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L1_R104_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "Ruang 104 Laboratorium Basah",
+   "lantai": 1,
+   "posisi": {
+    "x": 45.6,
+    "y": 0.0,
+    "z": -13.2
+   },
+   "rotasiY": 180,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L1_R105",
+   "tipe": "kayu",
+   "ruang": "Ruang 105 Laboratorium Instrumen",
+   "lantai": 1,
+   "posisi": {
+    "x": 50.4,
+    "y": 0.0,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L1_Entrance_Utama_A",
+   "tipe": "kaca_ganda",
+   "ruang": "Entrance Utama",
+   "lantai": 1,
+   "posisi": {
+    "x": 1.8,
+    "y": 0.0,
+    "z": -4.8
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.9
+  },
+  {
+   "nama": "Pintu_L1_Entrance_Utama_A_Daun2",
+   "tipe": "kaca_ganda_daun2",
+   "ruang": "Entrance Utama",
+   "lantai": 1,
+   "posisi": {
+    "x": 1.8,
+    "y": 0.0,
+    "z": -6.6
+   },
+   "rotasiY": 270,
+   "arahBuka": 1,
+   "lebar": 0.9
+  },
+  {
+   "nama": "Pintu_L1_Entrance_Utama_B",
+   "tipe": "kaca_ganda",
+   "ruang": "Entrance Utama",
+   "lantai": 1,
+   "posisi": {
+    "x": 1.8,
+    "y": 0.0,
+    "z": -6.8
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.9
+  },
+  {
+   "nama": "Pintu_L1_Entrance_Utama_B_Daun2",
+   "tipe": "kaca_ganda_daun2",
+   "ruang": "Entrance Utama",
+   "lantai": 1,
+   "posisi": {
+    "x": 1.8,
+    "y": 0.0,
+    "z": -8.6
+   },
+   "rotasiY": 270,
+   "arahBuka": 1,
+   "lebar": 0.9
+  },
+  {
+   "nama": "Pintu_L1_L1_Panel",
+   "tipe": "kisi",
+   "ruang": "Ruang Panel Listrik dan Server",
+   "lantai": 1,
+   "posisi": {
+    "x": 14.7,
+    "y": 0.0,
+    "z": -7.6
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L1_R106_A",
+   "tipe": "ganda",
+   "ruang": "Ruang 106 Kelas Serbaguna",
+   "lantai": 1,
+   "posisi": {
+    "x": 12.6,
+    "y": 0.0,
+    "z": -25.05
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L1_R106_A_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "Ruang 106 Kelas Serbaguna",
+   "lantai": 1,
+   "posisi": {
+    "x": 12.6,
+    "y": 0.0,
+    "z": -26.65
+   },
+   "rotasiY": 270,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L1_R106_B",
+   "tipe": "kayu",
+   "ruang": "Ruang 106 Kelas Serbaguna",
+   "lantai": 1,
+   "posisi": {
+    "x": 12.6,
+    "y": 0.0,
+    "z": -19.4
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L1_R107",
+   "tipe": "kayu",
+   "ruang": "Ruang 107 Ruang Dosen",
+   "lantai": 1,
+   "posisi": {
+    "x": 12.6,
+    "y": 0.0,
+    "z": -37.3
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L1_R108",
+   "tipe": "kayu",
+   "ruang": "Ruang 108 Ruang Rapat",
+   "lantai": 1,
+   "posisi": {
+    "x": 12.6,
+    "y": 0.0,
+    "z": -42.1
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L1_Ruang_Panel_Utara",
+   "tipe": "kisi",
+   "ruang": "Ruang Panel",
+   "lantai": 1,
+   "posisi": {
+    "x": 2.4,
+    "y": 0.0,
+    "z": -15.6
+   },
+   "rotasiY": 0,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L1_Shaft_Timur",
+   "tipe": "kisi",
+   "ruang": "Shaft ME",
+   "lantai": 1,
+   "posisi": {
+    "x": 39.5,
+    "y": 0.0,
+    "z": -1.8
+   },
+   "rotasiY": 0,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L1_Toilet_Timur_Pria",
+   "tipe": "kisi",
+   "ruang": "Toilet Pria lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 38.4,
+    "y": 0.0,
+    "z": -8.8
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L1_Toilet_Timur_Wanita",
+   "tipe": "kisi",
+   "ruang": "Toilet Wanita lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 40.6,
+    "y": 0.0,
+    "z": -8.8
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Tim_Pria_PintuWC_L1_1",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 39.675,
+    "y": 0.15,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Pria_PintuWC_L1_2",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 38.755,
+    "y": 0.15,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Pria_PintuWC_L1_3",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 37.835,
+    "y": 0.15,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Wanita_PintuWC_L1_1",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 42.9,
+    "y": 0.15,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Wanita_PintuWC_L1_2",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 41.98,
+    "y": 0.15,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Wanita_PintuWC_L1_3",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 41.06,
+    "y": 0.15,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Pintu_L1_Janitor_Timur",
+   "tipe": "kisi",
+   "ruang": "309 Janitor",
+   "lantai": 1,
+   "posisi": {
+    "x": 38.0,
+    "y": 0.0,
+    "z": -9.0
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L1_Shaft_Utara",
+   "tipe": "kisi",
+   "ruang": "Shaft ME",
+   "lantai": 1,
+   "posisi": {
+    "x": 1.8,
+    "y": 0.0,
+    "z": -30.4
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L1_Toilet_Utara_Wanita",
+   "tipe": "kisi",
+   "ruang": "Toilet Wanita lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 7.6,
+    "y": 0.0,
+    "z": -29.6
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L1_Toilet_Utara_Pria",
+   "tipe": "kisi",
+   "ruang": "Toilet Pria lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 7.6,
+    "y": 0.0,
+    "z": -32.4
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Utr_Wanita_PintuWC_L1_1",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 4.925,
+    "y": 0.15,
+    "z": -27.925
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Wanita_PintuWC_L1_2",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 4.925,
+    "y": 0.15,
+    "z": -28.845
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Wanita_PintuWC_L1_3",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 4.925,
+    "y": 0.15,
+    "z": -29.765
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Pria_PintuWC_L1_1",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 4.925,
+    "y": 0.15,
+    "z": -31.225
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Pria_PintuWC_L1_2",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 4.925,
+    "y": 0.15,
+    "z": -32.145
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Pria_PintuWC_L1_3",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 1",
+   "lantai": 1,
+   "posisi": {
+    "x": 4.925,
+    "y": 0.15,
+    "z": -33.065
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Pintu_L1_Janitor_Utara",
+   "tipe": "kisi",
+   "ruang": "309 Janitor",
+   "lantai": 1,
+   "posisi": {
+    "x": 7.75,
+    "y": 0.0,
+    "z": -29.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L2_R_Teknisi",
+   "tipe": "kayu",
+   "ruang": "Ruang Teknisi Laboratorium",
+   "lantai": 2,
+   "posisi": {
+    "x": 2.6,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L2_R204",
+   "tipe": "ganda",
+   "ruang": "204 Lab Teknologi Pangan",
+   "lantai": 2,
+   "posisi": {
+    "x": 9.4,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R204_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "204 Lab Teknologi Pangan",
+   "lantai": 2,
+   "posisi": {
+    "x": 11.0,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 180,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R203_A",
+   "tipe": "ganda",
+   "ruang": "203 Lab Pusat Penelitian Pangan Pertanian",
+   "lantai": 2,
+   "posisi": {
+    "x": 19.6,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R203_A_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "203 Lab Pusat Penelitian Pangan Pertanian",
+   "lantai": 2,
+   "posisi": {
+    "x": 21.2,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 180,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R203_B",
+   "tipe": "kayu",
+   "ruang": "203 Lab Pusat Penelitian Pangan Pertanian",
+   "lantai": 2,
+   "posisi": {
+    "x": 28.7,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L2_R202",
+   "tipe": "ganda",
+   "ruang": "202 Lab Kimia Material",
+   "lantai": 2,
+   "posisi": {
+    "x": 31.4,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R202_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "202 Lab Kimia Material",
+   "lantai": 2,
+   "posisi": {
+    "x": 33.0,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 180,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R201_A",
+   "tipe": "ganda",
+   "ruang": "201 Lab Pusat Penelitian Energi",
+   "lantai": 2,
+   "posisi": {
+    "x": 44.2,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R201_A_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "201 Lab Pusat Penelitian Energi",
+   "lantai": 2,
+   "posisi": {
+    "x": 45.8,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 180,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R201_B",
+   "tipe": "kayu",
+   "ruang": "201 Lab Pusat Penelitian Energi",
+   "lantai": 2,
+   "posisi": {
+    "x": 54.1,
+    "y": 4.2,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L2_R208",
+   "tipe": "kayu",
+   "ruang": "208 Mushola",
+   "lantai": 2,
+   "posisi": {
+    "x": 14.7,
+    "y": 4.2,
+    "z": -7.6
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L2_R205_A",
+   "tipe": "ganda",
+   "ruang": "205 Kantor Administrasi",
+   "lantai": 2,
+   "posisi": {
+    "x": 12.6,
+    "y": 4.2,
+    "z": -25.05
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R205_A_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "205 Kantor Administrasi",
+   "lantai": 2,
+   "posisi": {
+    "x": 12.6,
+    "y": 4.2,
+    "z": -26.65
+   },
+   "rotasiY": 270,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L2_R205_B",
+   "tipe": "kayu",
+   "ruang": "205 Kantor Administrasi",
+   "lantai": 2,
+   "posisi": {
+    "x": 12.6,
+    "y": 4.2,
+    "z": -19.4
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L2_R206",
+   "tipe": "kayu",
+   "ruang": "206 Lab Rekayasa Keselamatan",
+   "lantai": 2,
+   "posisi": {
+    "x": 12.6,
+    "y": 4.2,
+    "z": -37.3
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L2_R207",
+   "tipe": "kayu",
+   "ruang": "207 Ruang Seminar",
+   "lantai": 2,
+   "posisi": {
+    "x": 12.6,
+    "y": 4.2,
+    "z": -42.1
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L2_Ruang_Panel_Utara",
+   "tipe": "kisi",
+   "ruang": "Ruang Panel",
+   "lantai": 2,
+   "posisi": {
+    "x": 2.4,
+    "y": 4.2,
+    "z": -15.6
+   },
+   "rotasiY": 0,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L2_Shaft_Timur",
+   "tipe": "kisi",
+   "ruang": "Shaft ME",
+   "lantai": 2,
+   "posisi": {
+    "x": 39.5,
+    "y": 4.2,
+    "z": -1.8
+   },
+   "rotasiY": 0,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L2_Toilet_Timur_Pria",
+   "tipe": "kisi",
+   "ruang": "Toilet Pria lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 38.4,
+    "y": 4.2,
+    "z": -8.8
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L2_Toilet_Timur_Wanita",
+   "tipe": "kisi",
+   "ruang": "Toilet Wanita lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 40.6,
+    "y": 4.2,
+    "z": -8.8
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Tim_Pria_PintuWC_L2_1",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 39.675,
+    "y": 4.35,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Pria_PintuWC_L2_2",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 38.755,
+    "y": 4.35,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Pria_PintuWC_L2_3",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 37.835,
+    "y": 4.35,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Wanita_PintuWC_L2_1",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 42.9,
+    "y": 4.35,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Wanita_PintuWC_L2_2",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 41.98,
+    "y": 4.35,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Wanita_PintuWC_L2_3",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 41.06,
+    "y": 4.35,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Pintu_L2_Janitor_Timur",
+   "tipe": "kisi",
+   "ruang": "309 Janitor",
+   "lantai": 2,
+   "posisi": {
+    "x": 38.0,
+    "y": 4.2,
+    "z": -9.0
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L2_Shaft_Utara",
+   "tipe": "kisi",
+   "ruang": "Shaft ME",
+   "lantai": 2,
+   "posisi": {
+    "x": 1.8,
+    "y": 4.2,
+    "z": -30.4
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L2_Toilet_Utara_Wanita",
+   "tipe": "kisi",
+   "ruang": "Toilet Wanita lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 7.6,
+    "y": 4.2,
+    "z": -29.6
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L2_Toilet_Utara_Pria",
+   "tipe": "kisi",
+   "ruang": "Toilet Pria lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 7.6,
+    "y": 4.2,
+    "z": -32.4
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Utr_Wanita_PintuWC_L2_1",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 4.925,
+    "y": 4.35,
+    "z": -27.925
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Wanita_PintuWC_L2_2",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 4.925,
+    "y": 4.35,
+    "z": -28.845
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Wanita_PintuWC_L2_3",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 4.925,
+    "y": 4.35,
+    "z": -29.765
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Pria_PintuWC_L2_1",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 4.925,
+    "y": 4.35,
+    "z": -31.225
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Pria_PintuWC_L2_2",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 4.925,
+    "y": 4.35,
+    "z": -32.145
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Pria_PintuWC_L2_3",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 2",
+   "lantai": 2,
+   "posisi": {
+    "x": 4.925,
+    "y": 4.35,
+    "z": -33.065
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Pintu_L2_Janitor_Utara",
+   "tipe": "kisi",
+   "ruang": "309 Janitor",
+   "lantai": 2,
+   "posisi": {
+    "x": 7.75,
+    "y": 4.2,
+    "z": -29.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L3_R306_A",
+   "tipe": "ganda",
+   "ruang": "306 Studio Perencanaan Tata Ruang",
+   "lantai": 3,
+   "posisi": {
+    "x": 2.8,
+    "y": 8.4,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L3_R306_A_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "306 Studio Perencanaan Tata Ruang",
+   "lantai": 3,
+   "posisi": {
+    "x": 4.4,
+    "y": 8.4,
+    "z": -13.2
+   },
+   "rotasiY": 180,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L3_R306_B",
+   "tipe": "kayu",
+   "ruang": "306 Studio Perencanaan Tata Ruang",
+   "lantai": 3,
+   "posisi": {
+    "x": 12.7,
+    "y": 8.4,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L3_R305",
+   "tipe": "kayu",
+   "ruang": "305 Lab Pengembangan Perangkat Lunak",
+   "lantai": 3,
+   "posisi": {
+    "x": 19.4,
+    "y": 8.4,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L3_R304",
+   "tipe": "kayu",
+   "ruang": "304 Lab Telekomunikasi dan Jaringan Komputer",
+   "lantai": 3,
+   "posisi": {
+    "x": 25.4,
+    "y": 8.4,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L3_R303",
+   "tipe": "kayu",
+   "ruang": "303 Lab Komputasi Tinggi",
+   "lantai": 3,
+   "posisi": {
+    "x": 31.4,
+    "y": 8.4,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L3_R302",
+   "tipe": "kayu",
+   "ruang": "302 Lab Elektronika dan Robotika",
+   "lantai": 3,
+   "posisi": {
+    "x": 44.0,
+    "y": 8.4,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L3_R301",
+   "tipe": "kayu",
+   "ruang": "301 Lab Fisika Lanjut",
+   "lantai": 3,
+   "posisi": {
+    "x": 50.4,
+    "y": 8.4,
+    "z": -13.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L3_R306_G",
+   "tipe": "kisi",
+   "ruang": "Gudang Studio 306",
+   "lantai": 3,
+   "posisi": {
+    "x": 14.7,
+    "y": 8.4,
+    "z": -7.6
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L3_R307_A",
+   "tipe": "ganda",
+   "ruang": "307 Studio Arsitektur dan Desain",
+   "lantai": 3,
+   "posisi": {
+    "x": 12.6,
+    "y": 8.4,
+    "z": -25.05
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L3_R307_A_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "307 Studio Arsitektur dan Desain",
+   "lantai": 3,
+   "posisi": {
+    "x": 12.6,
+    "y": 8.4,
+    "z": -26.65
+   },
+   "rotasiY": 270,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L3_R307_B",
+   "tipe": "kayu",
+   "ruang": "307 Studio Arsitektur dan Desain",
+   "lantai": 3,
+   "posisi": {
+    "x": 12.6,
+    "y": 8.4,
+    "z": -19.4
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L3_R308_A",
+   "tipe": "ganda",
+   "ruang": "308 Lab Pusat Penelitian Smart City",
+   "lantai": 3,
+   "posisi": {
+    "x": 12.6,
+    "y": 8.4,
+    "z": -41.45
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L3_R308_A_Daun2",
+   "tipe": "ganda_daun2",
+   "ruang": "308 Lab Pusat Penelitian Smart City",
+   "lantai": 3,
+   "posisi": {
+    "x": 12.6,
+    "y": 8.4,
+    "z": -43.05
+   },
+   "rotasiY": 270,
+   "arahBuka": -1,
+   "lebar": 0.8
+  },
+  {
+   "nama": "Pintu_L3_R308_B",
+   "tipe": "kayu",
+   "ruang": "308 Lab Pusat Penelitian Smart City",
+   "lantai": 3,
+   "posisi": {
+    "x": 12.6,
+    "y": 8.4,
+    "z": -35.0
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.95
+  },
+  {
+   "nama": "Pintu_L3_Ruang_Panel_Utara",
+   "tipe": "kisi",
+   "ruang": "Ruang Panel",
+   "lantai": 3,
+   "posisi": {
+    "x": 2.4,
+    "y": 8.4,
+    "z": -15.6
+   },
+   "rotasiY": 0,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L3_Shaft_Timur",
+   "tipe": "kisi",
+   "ruang": "Shaft ME",
+   "lantai": 3,
+   "posisi": {
+    "x": 39.5,
+    "y": 8.4,
+    "z": -1.8
+   },
+   "rotasiY": 0,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L3_Toilet_Timur_Pria",
+   "tipe": "kisi",
+   "ruang": "Toilet Pria lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 38.4,
+    "y": 8.4,
+    "z": -8.8
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L3_Toilet_Timur_Wanita",
+   "tipe": "kisi",
+   "ruang": "Toilet Wanita lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 40.6,
+    "y": 8.4,
+    "z": -8.8
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Tim_Pria_PintuWC_L3_1",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 39.675,
+    "y": 8.55,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Pria_PintuWC_L3_2",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 38.755,
+    "y": 8.55,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Pria_PintuWC_L3_3",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 37.835,
+    "y": 8.55,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Wanita_PintuWC_L3_1",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 42.9,
+    "y": 8.55,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Wanita_PintuWC_L3_2",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 41.98,
+    "y": 8.55,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Tim_Wanita_PintuWC_L3_3",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 41.06,
+    "y": 8.55,
+    "z": -5.725
+   },
+   "rotasiY": 180,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Pintu_L3_Janitor_Timur",
+   "tipe": "kisi",
+   "ruang": "309 Janitor",
+   "lantai": 3,
+   "posisi": {
+    "x": 38.0,
+    "y": 8.4,
+    "z": -9.0
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L3_Shaft_Utara",
+   "tipe": "kisi",
+   "ruang": "Shaft ME",
+   "lantai": 3,
+   "posisi": {
+    "x": 1.8,
+    "y": 8.4,
+    "z": -30.4
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L3_Toilet_Utara_Wanita",
+   "tipe": "kisi",
+   "ruang": "Toilet Wanita lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 7.6,
+    "y": 8.4,
+    "z": -29.6
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Pintu_L3_Toilet_Utara_Pria",
+   "tipe": "kisi",
+   "ruang": "Toilet Pria lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 7.6,
+    "y": 8.4,
+    "z": -32.4
+   },
+   "rotasiY": 90,
+   "arahBuka": 1,
+   "lebar": 0.85
+  },
+  {
+   "nama": "Utr_Wanita_PintuWC_L3_1",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 4.925,
+    "y": 8.55,
+    "z": -27.925
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Wanita_PintuWC_L3_2",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 4.925,
+    "y": 8.55,
+    "z": -28.845
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Wanita_PintuWC_L3_3",
+   "tipe": "wc",
+   "ruang": "Toilet Wanita lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 4.925,
+    "y": 8.55,
+    "z": -29.765
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Pria_PintuWC_L3_1",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 4.925,
+    "y": 8.55,
+    "z": -31.225
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Pria_PintuWC_L3_2",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 4.925,
+    "y": 8.55,
+    "z": -32.145
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Utr_Pria_PintuWC_L3_3",
+   "tipe": "wc",
+   "ruang": "Toilet Pria lantai 3",
+   "lantai": 3,
+   "posisi": {
+    "x": 4.925,
+    "y": 8.55,
+    "z": -33.065
+   },
+   "rotasiY": 90,
+   "arahBuka": -1,
+   "lebar": 0.86
+  },
+  {
+   "nama": "Pintu_L3_Janitor_Utara",
+   "tipe": "kisi",
+   "ruang": "309 Janitor",
+   "lantai": 3,
+   "posisi": {
+    "x": 7.75,
+    "y": 8.4,
+    "z": -29.2
+   },
+   "rotasiY": 0,
+   "arahBuka": -1,
+   "lebar": 0.85
+  }
+ ],
+ "lift": {
+  "lebar_bukaan": 1.1,
+  "tinggi_bukaan": 2.2,
+  "lebar_daun": 0.55,
+  "kabin_posisi_awal": {
+   "x": 6.2,
+   "y": 0.0,
+   "z": -16.575
+  },
+  "kabin_rotasiY": 270,
+  "lantai_y": [
+   0.0,
+   4.2,
+   8.4
+  ],
+  "pintu_lantai": [
+   {
+    "nama": "PintuLift_L1_Kiri",
+    "lantai": 1,
+    "posisi": {
+     "x": 5.65,
+     "y": 0.0,
+     "z": -15.54
+    },
+    "rotasiY": 0
+   },
+   {
+    "nama": "PintuLift_L1_Kanan",
+    "lantai": 1,
+    "posisi": {
+     "x": 6.75,
+     "y": 0.0,
+     "z": -15.54
+    },
+    "rotasiY": 180
+   },
+   {
+    "nama": "PintuLift_L2_Kiri",
+    "lantai": 2,
+    "posisi": {
+     "x": 5.65,
+     "y": 4.2,
+     "z": -15.54
+    },
+    "rotasiY": 0
+   },
+   {
+    "nama": "PintuLift_L2_Kanan",
+    "lantai": 2,
+    "posisi": {
+     "x": 6.75,
+     "y": 4.2,
+     "z": -15.54
+    },
+    "rotasiY": 180
+   },
+   {
+    "nama": "PintuLift_L3_Kiri",
+    "lantai": 3,
+    "posisi": {
+     "x": 5.65,
+     "y": 8.4,
+     "z": -15.54
+    },
+    "rotasiY": 0
+   },
+   {
+    "nama": "PintuLift_L3_Kanan",
+    "lantai": 3,
+    "posisi": {
+     "x": 6.75,
+     "y": 8.4,
+     "z": -15.54
+    },
+    "rotasiY": 180
+   }
+  ],
+  "titik_tunggu": [
+   {
+    "lantai": 1,
+    "posisi": {
+     "x": 6.2,
+     "y": 1.0,
+     "z": -14.4
+    }
+   },
+   {
+    "lantai": 2,
+    "posisi": {
+     "x": 6.2,
+     "y": 5.2,
+     "z": -14.4
+    }
+   },
+   {
+    "lantai": 3,
+    "posisi": {
+     "x": 6.2,
+     "y": 9.4,
+     "z": -14.4
+    }
+   }
+  ]
+ }
+}

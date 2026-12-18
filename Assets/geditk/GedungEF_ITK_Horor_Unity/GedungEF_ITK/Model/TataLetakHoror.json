@@ -1,0 +1,2201 @@
+{
+ "loker": [
+  {
+   "nama": "Loker_E101",
+   "pos": {
+    "x": 10.0,
+    "y": 0.45,
+    "z": -26.282
+   },
+   "yaw": 0.0,
+   "gedung": "E",
+   "lantai": 1
+  },
+  {
+   "nama": "Loker_E104",
+   "pos": {
+    "x": -10.0,
+    "y": 0.45,
+    "z": -31.615
+   },
+   "yaw": 0.0,
+   "gedung": "E",
+   "lantai": 1
+  },
+  {
+   "nama": "Loker_E201",
+   "pos": {
+    "x": 10.0,
+    "y": 4.65,
+    "z": -26.282
+   },
+   "yaw": 0.0,
+   "gedung": "E",
+   "lantai": 2
+  },
+  {
+   "nama": "Loker_E204",
+   "pos": {
+    "x": -10.0,
+    "y": 4.65,
+    "z": -31.615
+   },
+   "yaw": 0.0,
+   "gedung": "E",
+   "lantai": 2
+  },
+  {
+   "nama": "Loker_E301",
+   "pos": {
+    "x": 10.0,
+    "y": 8.85,
+    "z": -23.615
+   },
+   "yaw": 0.0,
+   "gedung": "E",
+   "lantai": 3
+  },
+  {
+   "nama": "Loker_E305",
+   "pos": {
+    "x": -10.0,
+    "y": 8.85,
+    "z": -31.615
+   },
+   "yaw": 0.0,
+   "gedung": "E",
+   "lantai": 3
+  },
+  {
+   "nama": "Loker_F101",
+   "pos": {
+    "x": -13.6,
+    "y": 0.45,
+    "z": 70.282
+   },
+   "yaw": 180.0,
+   "gedung": "F",
+   "lantai": 1
+  },
+  {
+   "nama": "Loker_F104",
+   "pos": {
+    "x": 6.4,
+    "y": 0.45,
+    "z": 75.615
+   },
+   "yaw": 180.0,
+   "gedung": "F",
+   "lantai": 1
+  },
+  {
+   "nama": "Loker_F201",
+   "pos": {
+    "x": -13.6,
+    "y": 4.65,
+    "z": 70.282
+   },
+   "yaw": 180.0,
+   "gedung": "F",
+   "lantai": 2
+  },
+  {
+   "nama": "Loker_F204",
+   "pos": {
+    "x": 6.4,
+    "y": 4.65,
+    "z": 75.615
+   },
+   "yaw": 180.0,
+   "gedung": "F",
+   "lantai": 2
+  },
+  {
+   "nama": "Loker_F301",
+   "pos": {
+    "x": -13.6,
+    "y": 8.85,
+    "z": 67.615
+   },
+   "yaw": 180.0,
+   "gedung": "F",
+   "lantai": 3
+  },
+  {
+   "nama": "Loker_F305",
+   "pos": {
+    "x": 6.4,
+    "y": 8.85,
+    "z": 75.615
+   },
+   "yaw": 180.0,
+   "gedung": "F",
+   "lantai": 3
+  }
+ ],
+ "rute": [
+  {
+   "nama": "E_L1",
+   "gedung": "E",
+   "lantai": 1,
+   "titik": [
+    {
+     "x": 5.6,
+     "y": 0.5,
+     "z": -3.5
+    },
+    {
+     "x": 5.6,
+     "y": 0.5,
+     "z": -15.0
+    },
+    {
+     "x": 5.9,
+     "y": 0.5,
+     "z": -35.933
+    },
+    {
+     "x": 8.0,
+     "y": 0.5,
+     "z": -35.933
+    },
+    {
+     "x": 11.62,
+     "y": 0.5,
+     "z": -35.533
+    },
+    {
+     "x": 11.62,
+     "y": 0.5,
+     "z": -30.067
+    },
+    {
+     "x": 11.62,
+     "y": 0.5,
+     "z": -35.533
+    },
+    {
+     "x": 8.0,
+     "y": 0.5,
+     "z": -35.933
+    },
+    {
+     "x": 5.9,
+     "y": 0.5,
+     "z": -35.933
+    },
+    {
+     "x": 5.6,
+     "y": 0.5,
+     "z": -36.0
+    },
+    {
+     "x": 5.6,
+     "y": 0.5,
+     "z": -44.0
+    },
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "z": -44.5
+    },
+    {
+     "x": -5.6,
+     "y": 0.5,
+     "z": -44.0
+    },
+    {
+     "x": -5.6,
+     "y": 0.5,
+     "z": -36.0
+    },
+    {
+     "x": -5.9,
+     "y": 0.5,
+     "z": -19.933
+    },
+    {
+     "x": -8.0,
+     "y": 0.5,
+     "z": -19.933
+    },
+    {
+     "x": -11.62,
+     "y": 0.5,
+     "z": -19.533
+    },
+    {
+     "x": -11.62,
+     "y": 0.5,
+     "z": -14.067
+    },
+    {
+     "x": -11.62,
+     "y": 0.5,
+     "z": -19.533
+    },
+    {
+     "x": -8.0,
+     "y": 0.5,
+     "z": -19.933
+    },
+    {
+     "x": -5.9,
+     "y": 0.5,
+     "z": -19.933
+    },
+    {
+     "x": -5.6,
+     "y": 0.5,
+     "z": -15.0
+    },
+    {
+     "x": -5.6,
+     "y": 0.5,
+     "z": -3.5
+    },
+    {
+     "x": 0.0,
+     "y": 0.5,
+     "z": -4.0
+    }
+   ]
+  },
+  {
+   "nama": "E_L2",
+   "gedung": "E",
+   "lantai": 2,
+   "titik": [
+    {
+     "x": 5.6,
+     "y": 4.7,
+     "z": -3.5
+    },
+    {
+     "x": 5.6,
+     "y": 4.7,
+     "z": -15.0
+    },
+    {
+     "x": 5.9,
+     "y": 4.7,
+     "z": -35.933
+    },
+    {
+     "x": 8.0,
+     "y": 4.7,
+     "z": -35.933
+    },
+    {
+     "x": 11.62,
+     "y": 4.7,
+     "z": -35.533
+    },
+    {
+     "x": 11.62,
+     "y": 4.7,
+     "z": -30.067
+    },
+    {
+     "x": 11.62,
+     "y": 4.7,
+     "z": -35.533
+    },
+    {
+     "x": 8.0,
+     "y": 4.7,
+     "z": -35.933
+    },
+    {
+     "x": 5.9,
+     "y": 4.7,
+     "z": -35.933
+    },
+    {
+     "x": 5.6,
+     "y": 4.7,
+     "z": -36.0
+    },
+    {
+     "x": 5.6,
+     "y": 4.7,
+     "z": -44.0
+    },
+    {
+     "x": 0.0,
+     "y": 4.7,
+     "z": -44.5
+    },
+    {
+     "x": -5.6,
+     "y": 4.7,
+     "z": -44.0
+    },
+    {
+     "x": -5.6,
+     "y": 4.7,
+     "z": -36.0
+    },
+    {
+     "x": -5.9,
+     "y": 4.7,
+     "z": -19.933
+    },
+    {
+     "x": -8.0,
+     "y": 4.7,
+     "z": -19.933
+    },
+    {
+     "x": -11.62,
+     "y": 4.7,
+     "z": -19.533
+    },
+    {
+     "x": -11.62,
+     "y": 4.7,
+     "z": -14.067
+    },
+    {
+     "x": -11.62,
+     "y": 4.7,
+     "z": -19.533
+    },
+    {
+     "x": -8.0,
+     "y": 4.7,
+     "z": -19.933
+    },
+    {
+     "x": -5.9,
+     "y": 4.7,
+     "z": -19.933
+    },
+    {
+     "x": -5.6,
+     "y": 4.7,
+     "z": -15.0
+    },
+    {
+     "x": -5.6,
+     "y": 4.7,
+     "z": -3.5
+    },
+    {
+     "x": 0.0,
+     "y": 4.7,
+     "z": -4.0
+    }
+   ]
+  },
+  {
+   "nama": "E_L3",
+   "gedung": "E",
+   "lantai": 3,
+   "titik": [
+    {
+     "x": 5.6,
+     "y": 8.9,
+     "z": -3.5
+    },
+    {
+     "x": 5.6,
+     "y": 8.9,
+     "z": -15.0
+    },
+    {
+     "x": 5.9,
+     "y": 8.9,
+     "z": -30.6
+    },
+    {
+     "x": 8.0,
+     "y": 8.9,
+     "z": -30.6
+    },
+    {
+     "x": 11.62,
+     "y": 8.9,
+     "z": -30.2
+    },
+    {
+     "x": 11.62,
+     "y": 8.9,
+     "z": -27.4
+    },
+    {
+     "x": 11.62,
+     "y": 8.9,
+     "z": -30.2
+    },
+    {
+     "x": 8.0,
+     "y": 8.9,
+     "z": -30.6
+    },
+    {
+     "x": 5.9,
+     "y": 8.9,
+     "z": -30.6
+    },
+    {
+     "x": 5.6,
+     "y": 8.9,
+     "z": -36.0
+    },
+    {
+     "x": 5.6,
+     "y": 8.9,
+     "z": -44.0
+    },
+    {
+     "x": 0.0,
+     "y": 8.9,
+     "z": -44.5
+    },
+    {
+     "x": -5.6,
+     "y": 8.9,
+     "z": -44.0
+    },
+    {
+     "x": -5.6,
+     "y": 8.9,
+     "z": -36.0
+    },
+    {
+     "x": -5.9,
+     "y": 8.9,
+     "z": -19.933
+    },
+    {
+     "x": -8.0,
+     "y": 8.9,
+     "z": -19.933
+    },
+    {
+     "x": -11.62,
+     "y": 8.9,
+     "z": -19.533
+    },
+    {
+     "x": -11.62,
+     "y": 8.9,
+     "z": -14.067
+    },
+    {
+     "x": -11.62,
+     "y": 8.9,
+     "z": -19.533
+    },
+    {
+     "x": -8.0,
+     "y": 8.9,
+     "z": -19.933
+    },
+    {
+     "x": -5.9,
+     "y": 8.9,
+     "z": -19.933
+    },
+    {
+     "x": -5.6,
+     "y": 8.9,
+     "z": -15.0
+    },
+    {
+     "x": -5.6,
+     "y": 8.9,
+     "z": -3.5
+    },
+    {
+     "x": 0.0,
+     "y": 8.9,
+     "z": -4.0
+    }
+   ]
+  },
+  {
+   "nama": "F_L1",
+   "gedung": "F",
+   "lantai": 1,
+   "titik": [
+    {
+     "x": -9.2,
+     "y": 0.5,
+     "z": 47.5
+    },
+    {
+     "x": -9.2,
+     "y": 0.5,
+     "z": 59.0
+    },
+    {
+     "x": -9.5,
+     "y": 0.5,
+     "z": 79.933
+    },
+    {
+     "x": -11.6,
+     "y": 0.5,
+     "z": 79.933
+    },
+    {
+     "x": -15.22,
+     "y": 0.5,
+     "z": 79.533
+    },
+    {
+     "x": -15.22,
+     "y": 0.5,
+     "z": 74.067
+    },
+    {
+     "x": -15.22,
+     "y": 0.5,
+     "z": 79.533
+    },
+    {
+     "x": -11.6,
+     "y": 0.5,
+     "z": 79.933
+    },
+    {
+     "x": -9.5,
+     "y": 0.5,
+     "z": 79.933
+    },
+    {
+     "x": -9.2,
+     "y": 0.5,
+     "z": 80.0
+    },
+    {
+     "x": -9.2,
+     "y": 0.5,
+     "z": 88.0
+    },
+    {
+     "x": -3.6,
+     "y": 0.5,
+     "z": 88.5
+    },
+    {
+     "x": 2.0,
+     "y": 0.5,
+     "z": 88.0
+    },
+    {
+     "x": 2.0,
+     "y": 0.5,
+     "z": 80.0
+    },
+    {
+     "x": 2.3,
+     "y": 0.5,
+     "z": 63.933
+    },
+    {
+     "x": 4.4,
+     "y": 0.5,
+     "z": 63.933
+    },
+    {
+     "x": 8.02,
+     "y": 0.5,
+     "z": 63.533
+    },
+    {
+     "x": 8.02,
+     "y": 0.5,
+     "z": 58.067
+    },
+    {
+     "x": 8.02,
+     "y": 0.5,
+     "z": 63.533
+    },
+    {
+     "x": 4.4,
+     "y": 0.5,
+     "z": 63.933
+    },
+    {
+     "x": 2.3,
+     "y": 0.5,
+     "z": 63.933
+    },
+    {
+     "x": 2.0,
+     "y": 0.5,
+     "z": 59.0
+    },
+    {
+     "x": 2.0,
+     "y": 0.5,
+     "z": 47.5
+    },
+    {
+     "x": -3.6,
+     "y": 0.5,
+     "z": 48.0
+    }
+   ]
+  },
+  {
+   "nama": "F_L2",
+   "gedung": "F",
+   "lantai": 2,
+   "titik": [
+    {
+     "x": -9.2,
+     "y": 4.7,
+     "z": 47.5
+    },
+    {
+     "x": -9.2,
+     "y": 4.7,
+     "z": 59.0
+    },
+    {
+     "x": -9.5,
+     "y": 4.7,
+     "z": 79.933
+    },
+    {
+     "x": -11.6,
+     "y": 4.7,
+     "z": 79.933
+    },
+    {
+     "x": -15.22,
+     "y": 4.7,
+     "z": 79.533
+    },
+    {
+     "x": -15.22,
+     "y": 4.7,
+     "z": 74.067
+    },
+    {
+     "x": -15.22,
+     "y": 4.7,
+     "z": 79.533
+    },
+    {
+     "x": -11.6,
+     "y": 4.7,
+     "z": 79.933
+    },
+    {
+     "x": -9.5,
+     "y": 4.7,
+     "z": 79.933
+    },
+    {
+     "x": -9.2,
+     "y": 4.7,
+     "z": 80.0
+    },
+    {
+     "x": -9.2,
+     "y": 4.7,
+     "z": 88.0
+    },
+    {
+     "x": -3.6,
+     "y": 4.7,
+     "z": 88.5
+    },
+    {
+     "x": 2.0,
+     "y": 4.7,
+     "z": 88.0
+    },
+    {
+     "x": 2.0,
+     "y": 4.7,
+     "z": 80.0
+    },
+    {
+     "x": 2.3,
+     "y": 4.7,
+     "z": 63.933
+    },
+    {
+     "x": 4.4,
+     "y": 4.7,
+     "z": 63.933
+    },
+    {
+     "x": 8.02,
+     "y": 4.7,
+     "z": 63.533
+    },
+    {
+     "x": 8.02,
+     "y": 4.7,
+     "z": 58.067
+    },
+    {
+     "x": 8.02,
+     "y": 4.7,
+     "z": 63.533
+    },
+    {
+     "x": 4.4,
+     "y": 4.7,
+     "z": 63.933
+    },
+    {
+     "x": 2.3,
+     "y": 4.7,
+     "z": 63.933
+    },
+    {
+     "x": 2.0,
+     "y": 4.7,
+     "z": 59.0
+    },
+    {
+     "x": 2.0,
+     "y": 4.7,
+     "z": 47.5
+    },
+    {
+     "x": -3.6,
+     "y": 4.7,
+     "z": 48.0
+    }
+   ]
+  },
+  {
+   "nama": "F_L3",
+   "gedung": "F",
+   "lantai": 3,
+   "titik": [
+    {
+     "x": -9.2,
+     "y": 8.9,
+     "z": 47.5
+    },
+    {
+     "x": -9.2,
+     "y": 8.9,
+     "z": 59.0
+    },
+    {
+     "x": -9.5,
+     "y": 8.9,
+     "z": 74.6
+    },
+    {
+     "x": -11.6,
+     "y": 8.9,
+     "z": 74.6
+    },
+    {
+     "x": -15.22,
+     "y": 8.9,
+     "z": 74.2
+    },
+    {
+     "x": -15.22,
+     "y": 8.9,
+     "z": 71.4
+    },
+    {
+     "x": -15.22,
+     "y": 8.9,
+     "z": 74.2
+    },
+    {
+     "x": -11.6,
+     "y": 8.9,
+     "z": 74.6
+    },
+    {
+     "x": -9.5,
+     "y": 8.9,
+     "z": 74.6
+    },
+    {
+     "x": -9.2,
+     "y": 8.9,
+     "z": 80.0
+    },
+    {
+     "x": -9.2,
+     "y": 8.9,
+     "z": 88.0
+    },
+    {
+     "x": -3.6,
+     "y": 8.9,
+     "z": 88.5
+    },
+    {
+     "x": 2.0,
+     "y": 8.9,
+     "z": 88.0
+    },
+    {
+     "x": 2.0,
+     "y": 8.9,
+     "z": 80.0
+    },
+    {
+     "x": 2.3,
+     "y": 8.9,
+     "z": 63.933
+    },
+    {
+     "x": 4.4,
+     "y": 8.9,
+     "z": 63.933
+    },
+    {
+     "x": 8.02,
+     "y": 8.9,
+     "z": 63.533
+    },
+    {
+     "x": 8.02,
+     "y": 8.9,
+     "z": 58.067
+    },
+    {
+     "x": 8.02,
+     "y": 8.9,
+     "z": 63.533
+    },
+    {
+     "x": 4.4,
+     "y": 8.9,
+     "z": 63.933
+    },
+    {
+     "x": 2.3,
+     "y": 8.9,
+     "z": 63.933
+    },
+    {
+     "x": 2.0,
+     "y": 8.9,
+     "z": 59.0
+    },
+    {
+     "x": 2.0,
+     "y": 8.9,
+     "z": 47.5
+    },
+    {
+     "x": -3.6,
+     "y": 8.9,
+     "z": 48.0
+    }
+   ]
+  },
+  {
+   "nama": "Parkir",
+   "gedung": "-",
+   "lantai": 0,
+   "titik": [
+    {
+     "x": -1.8,
+     "y": 0.15,
+     "z": 10.5
+    },
+    {
+     "x": 11.4,
+     "y": 0.15,
+     "z": 10.552
+    },
+    {
+     "x": 11.4,
+     "y": 0.15,
+     "z": 33.503
+    },
+    {
+     "x": 22.75,
+     "y": 0.15,
+     "z": 33.2
+    },
+    {
+     "x": 22.0,
+     "y": 0.15,
+     "z": 22.0
+    },
+    {
+     "x": -1.8,
+     "y": 0.15,
+     "z": 22.0
+    },
+    {
+     "x": -1.8,
+     "y": 0.15,
+     "z": 33.5
+    }
+   ]
+  }
+ ],
+ "bangku": [
+  {
+   "nama": "BangkuPanjang_Lobi_E",
+   "pos": {
+    "x": 4.0,
+    "y": 0.45,
+    "z": -4.2
+   },
+   "yaw": 0.0
+  },
+  {
+   "nama": "BangkuPanjang_Lobi_F",
+   "pos": {
+    "x": -7.6,
+    "y": 0.45,
+    "z": 48.2
+   },
+   "yaw": 180.0
+  }
+ ],
+ "posSatpam": {
+  "nama": "Pos_Satpam",
+  "pos": {
+   "x": 22.1,
+   "y": 0.0,
+   "z": 35.4
+  },
+  "yaw": 180.0
+ },
+ "spawn": {
+  "nama": "Spawn_Horor",
+  "pos": {
+   "x": -1.8,
+   "y": 0.2,
+   "z": 13.0
+  },
+  "yaw": 180.0
+ },
+ "catatan": [
+  {
+   "nama": "Catatan_01",
+   "judul": "Pengumuman Kampus (1/8)",
+   "isi": "PENGUMUMAN\nGedung E & F dikunci pukul 22.00 WITA. Mahasiswa DILARANG menginap di lab maupun ruang kelas. Satpam berpatroli sepanjang malam.\n\nDi bawahnya ada tulisan tangan yang gemetar:\n\"Jam di lobi berhenti di 02:14. Jam di lorong juga. Jam di HP-ku juga... Kenapa semuanya 02:14?\"",
+   "pos": {
+    "x": 2.5,
+    "y": 0.45,
+    "z": -5.0
+   },
+   "yaw": 335.0
+  },
+  {
+   "nama": "Catatan_02",
+   "judul": "Catatan Tugas Proyek (2/8)",
+   "isi": "Deadline tugas proyek: besok pukul 08.00.\nSudah tiga malam aku hampir tidak tidur. Ini kopi sachet keenam malam ini.\n\nLaptopku kutaruh di meja dosen biar bisa di-charge, lalu aku duduk di kursi sebentar... cuma mau memejamkan mata lima menit.\nSEMUA tugasku ada di laptop itu. Kalau aku ketiduran: AMBIL LAPTOPNYA DULU, baru cari jalan keluar.\n\nDadaku terasa berat dan tangan kiriku kesemutan... mungkin cuma kurang tidur.",
+   "pos": {
+    "x": 12.58,
+    "y": 1.22,
+    "z": -17.6
+   },
+   "yaw": 8.0
+  },
+  {
+   "nama": "Catatan_03",
+   "judul": "Kertas Basah di Wastafel (3/8)",
+   "isi": "Wajahku di cermin pucat sekali. Bibirku kebiruan.\nAku membasuh muka berkali-kali, tapi airnya tidak terasa dingin... tidak terasa apa-apa.\n\nDari kejauhan terdengar sirine ambulans. Setiap aku menemukan kertas seperti ini, suaranya makin dekat.",
+   "pos": {
+    "x": 14.495,
+    "y": 1.32,
+    "z": -10.15
+   },
+   "yaw": 270.0
+  },
+  {
+   "nama": "Catatan_04",
+   "judul": "Buku Jaga Satpam (4/8)",
+   "isi": "Petugas jaga malam - Pos Satpam ITK\n22.05  Semua ruangan dikunci. Lab komputer dikunci dari luar.\n01.50  Monitor di lab masih menyala. Mungkin ada yang lupa mematikan.\n02.14  Cek lab.\n\nHalaman berikutnya tertulis tergesa-gesa:\n\"ADA MAHASISWA TIDAK SADAR DI MEJA LAB! TIDAK BERNAPAS! TELEPON AMBULANS SEKARANG!\"",
+   "pos": {
+    "x": 21.2,
+    "y": 0.9,
+    "z": 36.25
+   },
+   "yaw": 180.0
+  },
+  {
+   "nama": "Catatan_05",
+   "judul": "Catatan Log Medis #02 (5/8)",
+   "isi": "Pukul 02:16 - Pasien mahasiswa, sekitar 21 tahun, ditemukan tidak sadarkan diri di meja lab komputer.\nTidak bernapas. Nadi tidak teraba.\n\nTindakan: resusitasi jantung paru (CPR) oleh petugas keamanan kampus sambil menunggu ambulans.",
+   "pos": {
+    "x": 12.58,
+    "y": 5.42,
+    "z": -38.933
+   },
+   "yaw": 354.0
+  },
+  {
+   "nama": "Catatan_06",
+   "judul": "Suara yang Memanggil (6/8)",
+   "isi": "Setiap kali Satpam itu mendekat, dadaku seperti ditekan keras.\nSatu... dua... tiga... empat... seperti ada yang menghitung.\n\nDan samar-samar aku mendengar suaranya: \"Dik! Bangun, Dik! Bertahan! Ambulansnya sudah dekat!\"\nKenapa suara orang yang memburuku terdengar seperti orang yang menangis?",
+   "pos": {
+    "x": -16.18,
+    "y": 1.22,
+    "z": 72.267
+   },
+   "yaw": 192.0
+  },
+  {
+   "nama": "Catatan_07",
+   "judul": "Catatan Log Medis #03 (7/8)",
+   "isi": "Pukul 02:21 - AED (alat kejut jantung) dipasang. Kejutan pertama: belum ada respons.\nPukul 02:23 - CPR dilanjutkan. Petugas keamanan menolak berhenti.\n\nRiwayat: kelelahan ekstrem (overwork), kurang tidur berhari-hari, konsumsi kafein berlebih. Kondisi: KRITIS.",
+   "pos": {
+    "x": 12.58,
+    "y": 9.62,
+    "z": -25.6
+   },
+   "yaw": 350.0
+  },
+  {
+   "nama": "Catatan_08",
+   "judul": "Halaman Terakhir (8/8)",
+   "isi": "Aku mulai mengerti.\nSatpam itu tidak sedang memburuku. Dia sedang berusaha menyelamatkanku.\nSetiap kali dia hampir menangkapku, bunyi \"bip... bip...\" di kepalaku makin pelan.\n\nGerbang depan ITK. Aku harus sampai ke sana.\nKalau aku sampai di gerbang... mungkin aku akan bangun.",
+   "pos": {
+    "x": -16.18,
+    "y": 9.62,
+    "z": 61.6
+   },
+   "yaw": 176.0
+  },
+  {
+   "nama": "Catatan_09",
+   "judul": "Memo Dosen - Kode Lantai 1 Gedung E",
+   "isi": "KODE KEYPAD RUANG KELAS GEDUNG E LANTAI 1\n\n          0  2  1  4\n\nUntuk dosen pengampu: pintu kelas otomatis terkunci pukul 22.00.\nAngkanya sama dengan jam di catatan medis itu... 02:14.",
+   "pos": {
+    "x": 13.45,
+    "y": 1.22,
+    "z": -17.6
+   },
+   "yaw": 348.0
+  },
+  {
+   "nama": "Catatan_10",
+   "judul": "Coretan Petugas Kebersihan - Kode Lantai 2 Gedung E",
+   "isi": "KODE KEYPAD RUANG KELAS GEDUNG E LANTAI 2\n\n          7  3  5  1\n\nCatatan petugas kebersihan: jangan lupa bersihkan kelas lantai 2 sebelum jam 10 malam.",
+   "pos": {
+    "x": 11.2,
+    "y": 1.21,
+    "z": -2.525
+   },
+   "yaw": 290.0
+  },
+  {
+   "nama": "Catatan_11",
+   "judul": "Kertas Terselip - Kode Lantai 3 Gedung E",
+   "isi": "KODE KEYPAD RUANG KELAS GEDUNG E LANTAI 3\n\n          4  8  2  6\n\nDitulis terburu-buru di balik lembar absensi.\nSiapa pun yang menulis ini... tulisannya mirip tulisanku sendiri.\n\nP.S. Keycard KHUSUS untuk pintu kaca depan gedung ketinggalan di kursi paling belakang\nsalah satu kelas lantai 3, dekat jendela.",
+   "pos": {
+    "x": 13.45,
+    "y": 5.42,
+    "z": -28.267
+   },
+   "yaw": 6.0
+  },
+  {
+   "nama": "Catatan_12",
+   "judul": "Kertas di Teras - Kode Lantai 1 Gedung F",
+   "isi": "KODE KEYPAD RUANG KELAS GEDUNG F LANTAI 1\n\n          1  6  9  0\n\nKertas basah terinjak-injak di depan pintu masuk Gedung F.\nAda bekas sepatu satpam di atasnya.",
+   "pos": {
+    "x": -2.4,
+    "y": 0.6,
+    "z": 42.4
+   },
+   "yaw": 145.0
+  },
+  {
+   "nama": "Catatan_13",
+   "judul": "Memo Asisten Lab - Kode Lantai 2 Gedung F",
+   "isi": "KODE KEYPAD RUANG KELAS GEDUNG F LANTAI 2\n\n          5  3  0  2\n\nKode diganti tiap semester. Tolong jangan ditempel di meja!",
+   "pos": {
+    "x": -17.05,
+    "y": 1.22,
+    "z": 82.933
+   },
+   "yaw": 172.0
+  },
+  {
+   "nama": "Catatan_14",
+   "judul": "Tisu Bertulisan - Kode Lantai 3 Gedung F",
+   "isi": "KODE KEYPAD RUANG KELAS GEDUNG F LANTAI 3\n\n          9  0  4  7\n\nDitulis di tisu dengan spidol yang hampir habis.\n\"Lantai 3. Ruang terakhir. Jangan sampai ketahuan.\"",
+   "pos": {
+    "x": -18.095,
+    "y": 5.52,
+    "z": 54.15
+   },
+   "yaw": 270.0
+  }
+ ],
+ "spawnKelas": {
+  "nama": "Spawn_Kelas_E101",
+  "pos": {
+   "x": 11.62,
+   "y": 1.6,
+   "z": -21.0
+  },
+  "yaw": 0.0
+ },
+ "itemCerita": [
+  {
+   "id": "KartuKacaE",
+   "nama": "Keycard_PintuKaca_E",
+   "model": "keycard",
+   "namaItem": "Keycard Khusus Pintu Kaca Gedung E",
+   "pos": {
+    "x": -13.0,
+    "y": 9.62,
+    "z": -1.6
+   },
+   "yaw": 335.0
+  },
+  {
+   "id": "KartuGedungF",
+   "nama": "Keycard_Gedung_F",
+   "model": "keycard",
+   "namaItem": "Keycard Gedung F",
+   "pos": {
+    "x": 22.98,
+    "y": 0.875,
+    "z": 36.24
+   },
+   "yaw": 160.0
+  },
+  {
+   "id": "KunciMotor",
+   "nama": "Kunci_Motor",
+   "model": "kuncimotor",
+   "namaItem": "Kunci Motor",
+   "pos": {
+    "x": 9.4,
+    "y": 9.62,
+    "z": 56.267
+   },
+   "yaw": 210.0
+  },
+  {
+   "id": "KartuLab",
+   "nama": "Keycard_Lab_Terpadu2",
+   "model": "keycard",
+   "namaItem": "Keycard Lab Terpadu 2",
+   "pos": {
+    "x": 9.4,
+    "y": 5.42,
+    "z": 66.93
+   },
+   "yaw": 20.0
+  }
+ ],
+ "kodePintu": [
+  {
+   "lantai": "E1",
+   "kode": "0214"
+  },
+  {
+   "lantai": "E2",
+   "kode": "7351"
+  },
+  {
+   "lantai": "E3",
+   "kode": "4826"
+  },
+  {
+   "lantai": "F1",
+   "kode": "1690"
+  },
+  {
+   "lantai": "F2",
+   "kode": "5302"
+  },
+  {
+   "lantai": "F3",
+   "kode": "9047"
+  }
+ ],
+ "keycardKhusus": {
+  "nama": "Keycard_Khusus_E306",
+  "pos": {
+   "x": -14.25,
+   "y": 9.33,
+   "z": -17.7
+  },
+  "yaw": 25.0
+ },
+ "perabotWC": [
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T1_W1",
+   "pos": {
+    "x": 10.292,
+    "y": 0.45,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T1_W2",
+   "pos": {
+    "x": 9.025,
+    "y": 0.45,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T1_W3",
+   "pos": {
+    "x": 7.758,
+    "y": 0.45,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T1_P1",
+   "pos": {
+    "x": 13.925,
+    "y": 0.45,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T1_P2",
+   "pos": {
+    "x": 12.025,
+    "y": 0.45,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L1_T1_1",
+   "pos": {
+    "x": 11.091,
+    "y": 0.45,
+    "z": -9.6
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L1_T1_2",
+   "pos": {
+    "x": 11.091,
+    "y": 0.45,
+    "z": -10.6
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L1_T1_3",
+   "pos": {
+    "x": 11.091,
+    "y": 0.45,
+    "z": -11.6
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T2_W1",
+   "pos": {
+    "x": -10.292,
+    "y": 0.45,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T2_W2",
+   "pos": {
+    "x": -9.025,
+    "y": 0.45,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T2_W3",
+   "pos": {
+    "x": -7.758,
+    "y": 0.45,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T2_P1",
+   "pos": {
+    "x": -13.925,
+    "y": 0.45,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L1_T2_P2",
+   "pos": {
+    "x": -12.025,
+    "y": 0.45,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L1_T2_1",
+   "pos": {
+    "x": -11.091,
+    "y": 0.45,
+    "z": -38.4
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L1_T2_2",
+   "pos": {
+    "x": -11.091,
+    "y": 0.45,
+    "z": -37.4
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L1_T2_3",
+   "pos": {
+    "x": -11.091,
+    "y": 0.45,
+    "z": -36.4
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T1_W1",
+   "pos": {
+    "x": 10.292,
+    "y": 4.65,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T1_W2",
+   "pos": {
+    "x": 9.025,
+    "y": 4.65,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T1_W3",
+   "pos": {
+    "x": 7.758,
+    "y": 4.65,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T1_P1",
+   "pos": {
+    "x": 13.925,
+    "y": 4.65,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T1_P2",
+   "pos": {
+    "x": 12.025,
+    "y": 4.65,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L2_T1_1",
+   "pos": {
+    "x": 11.091,
+    "y": 4.65,
+    "z": -9.6
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L2_T1_2",
+   "pos": {
+    "x": 11.091,
+    "y": 4.65,
+    "z": -10.6
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L2_T1_3",
+   "pos": {
+    "x": 11.091,
+    "y": 4.65,
+    "z": -11.6
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T2_W1",
+   "pos": {
+    "x": -10.292,
+    "y": 4.65,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T2_W2",
+   "pos": {
+    "x": -9.025,
+    "y": 4.65,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T2_W3",
+   "pos": {
+    "x": -7.758,
+    "y": 4.65,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T2_P1",
+   "pos": {
+    "x": -13.925,
+    "y": 4.65,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L2_T2_P2",
+   "pos": {
+    "x": -12.025,
+    "y": 4.65,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L2_T2_1",
+   "pos": {
+    "x": -11.091,
+    "y": 4.65,
+    "z": -38.4
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L2_T2_2",
+   "pos": {
+    "x": -11.091,
+    "y": 4.65,
+    "z": -37.4
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L2_T2_3",
+   "pos": {
+    "x": -11.091,
+    "y": 4.65,
+    "z": -36.4
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T1_W1",
+   "pos": {
+    "x": 10.292,
+    "y": 8.85,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T1_W2",
+   "pos": {
+    "x": 9.025,
+    "y": 8.85,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T1_W3",
+   "pos": {
+    "x": 7.758,
+    "y": 8.85,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T1_P1",
+   "pos": {
+    "x": 13.925,
+    "y": 8.85,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T1_P2",
+   "pos": {
+    "x": 12.025,
+    "y": 8.85,
+    "z": -15.851
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L3_T1_1",
+   "pos": {
+    "x": 11.091,
+    "y": 8.85,
+    "z": -9.6
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L3_T1_2",
+   "pos": {
+    "x": 11.091,
+    "y": 8.85,
+    "z": -10.6
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L3_T1_3",
+   "pos": {
+    "x": 11.091,
+    "y": 8.85,
+    "z": -11.6
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T2_W1",
+   "pos": {
+    "x": -10.292,
+    "y": 8.85,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T2_W2",
+   "pos": {
+    "x": -9.025,
+    "y": 8.85,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T2_W3",
+   "pos": {
+    "x": -7.758,
+    "y": 8.85,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T2_P1",
+   "pos": {
+    "x": -13.925,
+    "y": 8.85,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_E_L3_T2_P2",
+   "pos": {
+    "x": -12.025,
+    "y": 8.85,
+    "z": -32.149
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L3_T2_1",
+   "pos": {
+    "x": -11.091,
+    "y": 8.85,
+    "z": -38.4
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L3_T2_2",
+   "pos": {
+    "x": -11.091,
+    "y": 8.85,
+    "z": -37.4
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_E_L3_T2_3",
+   "pos": {
+    "x": -11.091,
+    "y": 8.85,
+    "z": -36.4
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T1_W1",
+   "pos": {
+    "x": -13.892,
+    "y": 0.45,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T1_W2",
+   "pos": {
+    "x": -12.625,
+    "y": 0.45,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T1_W3",
+   "pos": {
+    "x": -11.358,
+    "y": 0.45,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T1_P1",
+   "pos": {
+    "x": -17.525,
+    "y": 0.45,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T1_P2",
+   "pos": {
+    "x": -15.625,
+    "y": 0.45,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L1_T1_1",
+   "pos": {
+    "x": -14.691,
+    "y": 0.45,
+    "z": 53.6
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L1_T1_2",
+   "pos": {
+    "x": -14.691,
+    "y": 0.45,
+    "z": 54.6
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L1_T1_3",
+   "pos": {
+    "x": -14.691,
+    "y": 0.45,
+    "z": 55.6
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T2_W1",
+   "pos": {
+    "x": 6.692,
+    "y": 0.45,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T2_W2",
+   "pos": {
+    "x": 5.425,
+    "y": 0.45,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T2_W3",
+   "pos": {
+    "x": 4.158,
+    "y": 0.45,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T2_P1",
+   "pos": {
+    "x": 10.325,
+    "y": 0.45,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L1_T2_P2",
+   "pos": {
+    "x": 8.425,
+    "y": 0.45,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L1_T2_1",
+   "pos": {
+    "x": 7.491,
+    "y": 0.45,
+    "z": 82.4
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L1_T2_2",
+   "pos": {
+    "x": 7.491,
+    "y": 0.45,
+    "z": 81.4
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L1_T2_3",
+   "pos": {
+    "x": 7.491,
+    "y": 0.45,
+    "z": 80.4
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T1_W1",
+   "pos": {
+    "x": -13.892,
+    "y": 4.65,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T1_W2",
+   "pos": {
+    "x": -12.625,
+    "y": 4.65,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T1_W3",
+   "pos": {
+    "x": -11.358,
+    "y": 4.65,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T1_P1",
+   "pos": {
+    "x": -17.525,
+    "y": 4.65,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T1_P2",
+   "pos": {
+    "x": -15.625,
+    "y": 4.65,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L2_T1_1",
+   "pos": {
+    "x": -14.691,
+    "y": 4.65,
+    "z": 53.6
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L2_T1_2",
+   "pos": {
+    "x": -14.691,
+    "y": 4.65,
+    "z": 54.6
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L2_T1_3",
+   "pos": {
+    "x": -14.691,
+    "y": 4.65,
+    "z": 55.6
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T2_W1",
+   "pos": {
+    "x": 6.692,
+    "y": 4.65,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T2_W2",
+   "pos": {
+    "x": 5.425,
+    "y": 4.65,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T2_W3",
+   "pos": {
+    "x": 4.158,
+    "y": 4.65,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T2_P1",
+   "pos": {
+    "x": 10.325,
+    "y": 4.65,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L2_T2_P2",
+   "pos": {
+    "x": 8.425,
+    "y": 4.65,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L2_T2_1",
+   "pos": {
+    "x": 7.491,
+    "y": 4.65,
+    "z": 82.4
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L2_T2_2",
+   "pos": {
+    "x": 7.491,
+    "y": 4.65,
+    "z": 81.4
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L2_T2_3",
+   "pos": {
+    "x": 7.491,
+    "y": 4.65,
+    "z": 80.4
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T1_W1",
+   "pos": {
+    "x": -13.892,
+    "y": 8.85,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T1_W2",
+   "pos": {
+    "x": -12.625,
+    "y": 8.85,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T1_W3",
+   "pos": {
+    "x": -11.358,
+    "y": 8.85,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T1_P1",
+   "pos": {
+    "x": -17.525,
+    "y": 8.85,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T1_P2",
+   "pos": {
+    "x": -15.625,
+    "y": 8.85,
+    "z": 59.851
+   },
+   "yaw": 180.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L3_T1_1",
+   "pos": {
+    "x": -14.691,
+    "y": 8.85,
+    "z": 53.6
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L3_T1_2",
+   "pos": {
+    "x": -14.691,
+    "y": 8.85,
+    "z": 54.6
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L3_T1_3",
+   "pos": {
+    "x": -14.691,
+    "y": 8.85,
+    "z": 55.6
+   },
+   "yaw": 270.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T2_W1",
+   "pos": {
+    "x": 6.692,
+    "y": 8.85,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T2_W2",
+   "pos": {
+    "x": 5.425,
+    "y": 8.85,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T2_W3",
+   "pos": {
+    "x": 4.158,
+    "y": 8.85,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T2_P1",
+   "pos": {
+    "x": 10.325,
+    "y": 8.85,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "kloset",
+   "nama": "Kloset_F_L3_T2_P2",
+   "pos": {
+    "x": 8.425,
+    "y": 8.85,
+    "z": 76.149
+   },
+   "yaw": 0.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L3_T2_1",
+   "pos": {
+    "x": 7.491,
+    "y": 8.85,
+    "z": 82.4
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L3_T2_2",
+   "pos": {
+    "x": 7.491,
+    "y": 8.85,
+    "z": 81.4
+   },
+   "yaw": 90.0
+  },
+  {
+   "jenis": "urinal",
+   "nama": "Urinal_F_L3_T2_3",
+   "pos": {
+    "x": 7.491,
+    "y": 8.85,
+    "z": 80.4
+   },
+   "yaw": 90.0
+  }
+ ],
+ "laptop": {
+  "nama": "Laptop_E101",
+  "pos": {
+   "x": 13.0,
+   "y": 1.22,
+   "z": -17.62
+  },
+  "yaw": 180.0
+ }
+}

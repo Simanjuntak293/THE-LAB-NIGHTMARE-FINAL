@@ -1,0 +1,44 @@
+[
+ {
+  "lantai": 1,
+  "x": 22.3,
+  "z": -15.09,
+  "belakang_x": 0.0,
+  "belakang_z": -1.0
+ },
+ {
+  "lantai": 1,
+  "x": 42.73,
+  "z": -9.35,
+  "belakang_x": 1.0,
+  "belakang_z": 0.0
+ },
+ {
+  "lantai": 2,
+  "x": 22.3,
+  "z": -15.09,
+  "belakang_x": 0.0,
+  "belakang_z": -1.0
+ },
+ {
+  "lantai": 2,
+  "x": 42.73,
+  "z": -9.35,
+  "belakang_x": 1.0,
+  "belakang_z": 0.0
+ },
+ {
+  "lantai": 3,
+  "x": 22.3,
+  "z": -15.09,
+  "belakang_x": 0.0,
+  "belakang_z": -1.0
+ },
+ {
+  "lantai": 3,
+  "x": 42.73,
+  "z": -9.35,
+  "belakang_x": 1.0,
+  "belakang_z": 0.0
+ }
+]

@@ -1,0 +1,155 @@
+# Material Library for Laboratorium Terpadu 2 - Institut Teknologi Kalimantan (ITK)
+# Compatible with Unity Engine Standard / URP / HDRP Shaders
+
+newmtl Concrete_White
+Ka 0.20 0.20 0.20
+Kd 0.91 0.91 0.89
+Ks 0.15 0.15 0.15
+Ns 20.0
+d 1.0
+illum 2
+
+newmtl Concrete_Grey
+Ka 0.20 0.20 0.20
+Kd 0.62 0.63 0.64
+Ks 0.15 0.15 0.15
+Ns 15.0
+d 1.0
+illum 2
+
+newmtl Facade_Yellow_ACP
+Ka 0.20 0.20 0.20
+Kd 0.96 0.72 0.02
+Ks 0.45 0.45 0.45
+Ns 65.0
+d 1.0
+illum 2
+
+newmtl Facade_Dayak_Steel
+Ka 0.20 0.20 0.20
+Kd 0.52 0.55 0.58
+Ks 0.60 0.60 0.60
+Ns 80.0
+d 1.0
+illum 2
+
+newmtl Window_Frame_White
+Ka 0.20 0.20 0.20
+Kd 0.95 0.96 0.97
+Ks 0.35 0.35 0.35
+Ns 50.0
+d 1.0
+illum 2
+
+newmtl Glass_Window
+Ka 0.20 0.20 0.20
+Kd 0.55 0.78 0.88
+Ks 0.90 0.90 0.90
+Ns 120.0
+d 0.35
+illum 2
+
+newmtl Metal_Louver
+Ka 0.20 0.20 0.20
+Kd 0.65 0.68 0.71
+Ks 0.55 0.55 0.55
+Ns 70.0
+d 1.0
+illum 2
+
+newmtl Bronze_Grille
+Ka 0.20 0.20 0.20
+Kd 0.36 0.27 0.22
+Ks 0.45 0.45 0.45
+Ns 55.0
+d 1.0
+illum 2
+
+newmtl Galvanized_Steel
+Ka 0.20 0.20 0.20
+Kd 0.72 0.75 0.78
+Ks 0.70 0.70 0.70
+Ns 90.0
+d 1.0
+illum 2
+
+newmtl Stainless_Steel
+Ka 0.20 0.20 0.20
+Kd 0.80 0.82 0.85
+Ks 0.85 0.85 0.85
+Ns 110.0
+d 1.0
+illum 2
+
+newmtl Wood_Door_And_Floor
+Ka 0.20 0.20 0.20
+Kd 0.58 0.38 0.22
+Ks 0.25 0.25 0.25
+Ns 30.0
+d 1.0
+illum 2
+
+newmtl Floor_Tile_Cream
+Ka 0.20 0.20 0.20
+Kd 0.84 0.81 0.76
+Ks 0.30 0.30 0.30
+Ns 40.0
+d 1.0
+illum 2
+
+newmtl Floor_Lab_Epoxy
+Ka 0.20 0.20 0.20
+Kd 0.75 0.78 0.79
+Ks 0.65 0.65 0.65
+Ns 95.0
+d 1.0
+illum 2
+
+newmtl Roof_Metal_Grey
+Ka 0.20 0.20 0.20
+Kd 0.68 0.71 0.74
+Ks 0.50 0.50 0.50
+Ns 60.0
+d 1.0
+illum 2
+
+newmtl Asphalt_Site
+Ka 0.20 0.20 0.20
+Kd 0.33 0.35 0.37
+Ks 0.10 0.10 0.10
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl Grass_Site
+Ka 0.20 0.20 0.20
+Kd 0.28 0.48 0.22
+Ks 0.05 0.05 0.05
+Ns 5.0
+d 1.0
+illum 2
+
+newmtl Bollard_Yellow
+Ka 0.20 0.20 0.20
+Kd 0.95 0.78 0.05
+Ks 0.25 0.25 0.25
+Ns 25.0
+d 1.0
+illum 2
+
+newmtl Bollard_Black
+Ka 0.20 0.20 0.20
+Kd 0.14 0.15 0.16
+Ks 0.20 0.20 0.20
+Ns 20.0
+d 1.0
+illum 2
+
+newmtl Bench_Cushion_Dark
+Ka 0.20 0.20 0.20
+Kd 0.18 0.20 0.22
+Ks 0.20 0.20 0.20
+Ns 25.0
+d 1.0
+illum 2
+

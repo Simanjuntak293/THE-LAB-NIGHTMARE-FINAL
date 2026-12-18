@@ -1,0 +1,123 @@
+# Material Gedung Laboratorium Terpadu 2 - ITK
+
+newmtl cermin
+Ka 0.200 0.210 0.215
+Kd 0.800 0.840 0.860
+Ks 0.950 0.950 0.950
+Ns 250.0
+d 1.000
+illum 2
+
+newmtl kaca
+Ka 0.138 0.170 0.185
+Kd 0.550 0.680 0.740
+Ks 0.700 0.700 0.700
+Ns 160.0
+d 0.350
+illum 2
+
+newmtl kayu_pintu
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 30.0
+d 1.000
+illum 2
+map_Kd tekstur/kayu_pintu.png
+
+newmtl keramik_lantai
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.300 0.300 0.300
+Ns 70.0
+d 1.000
+illum 2
+map_Kd tekstur/keramik_lantai.png
+
+newmtl kertas
+Ka 0.242 0.242 0.240
+Kd 0.970 0.970 0.960
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kusen_alu
+Ka 0.175 0.180 0.185
+Kd 0.700 0.720 0.740
+Ks 0.500 0.500 0.500
+Ns 90.0
+d 1.000
+illum 2
+
+newmtl kusen_putih
+Ka 0.233 0.235 0.237
+Kd 0.930 0.940 0.950
+Ks 0.300 0.300 0.300
+Ns 50.0
+d 1.000
+illum 2
+
+newmtl lampu
+Ka 0.250 0.247 0.233
+Kd 1.000 0.990 0.930
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl logam_krom
+Ka 0.195 0.198 0.203
+Kd 0.780 0.790 0.810
+Ks 0.900 0.900 0.900
+Ns 180.0
+d 1.000
+illum 2
+
+newmtl partisi_toilet
+Ka 0.225 0.215 0.190
+Kd 0.900 0.860 0.760
+Ks 0.200 0.200 0.200
+Ns 40.0
+d 1.000
+illum 2
+
+newmtl pintu_kisi
+Ka 0.237 0.237 0.237
+Kd 0.950 0.950 0.950
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl plafon_lift
+Ka 0.230 0.230 0.230
+Kd 0.920 0.920 0.920
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl plastik_hitam
+Ka 0.025 0.025 0.028
+Kd 0.100 0.100 0.110
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl rambu_biru
+Ka 0.025 0.075 0.163
+Kd 0.100 0.300 0.650
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl stainless
+Ka 0.185 0.188 0.193
+Kd 0.740 0.750 0.770
+Ks 0.900 0.900 0.900
+Ns 180.0
+d 1.000
+illum 2

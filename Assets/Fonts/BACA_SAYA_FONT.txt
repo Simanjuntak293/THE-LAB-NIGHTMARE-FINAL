@@ -1,0 +1,24 @@
+﻿FOLDER FONT - THE LAB NIGHTMARE
+Semua font proyek dikumpulkan di folder ini (satu subfolder per keluarga font, file lisensi ikut).
+Pengecualian: font bawaan TextMesh Pro (LiberationSans SDF) tetap di 'TextMesh Pro/Resources/Fonts & Materials'
+karena TextMesh Pro memuatnya otomatis dari folder Resources itu. Jangan dipindah.
+Dibuat oleh Tools > The Lab Nightmare > Rapikan Assets.
+
+DAFTAR FONT DI PROYEK (17):
+- Assets/Fonts/Digits/Digits.TTF
+- Assets/Fonts/DigitsFonts/DigitsFonts.asset   [TMP Font Asset]
+- Assets/TextMesh Pro/Examples & Extras/Fonts/Anton.ttf
+- Assets/TextMesh Pro/Examples & Extras/Fonts/Bangers.ttf
+- Assets/TextMesh Pro/Examples & Extras/Fonts/Electronic Highway Sign.TTF
+- Assets/TextMesh Pro/Examples & Extras/Fonts/Oswald-Bold.ttf
+- Assets/TextMesh Pro/Examples & Extras/Fonts/Roboto-Bold.ttf
+- Assets/TextMesh Pro/Examples & Extras/Fonts/Unity.ttf
+- Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF.asset   [TMP Font Asset]
+- Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Bangers SDF.asset   [TMP Font Asset]
+- Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset   [TMP Font Asset]
+- Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Oswald Bold SDF.asset   [TMP Font Asset]
+- Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF.asset   [TMP Font Asset]
+- Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Unity SDF.asset   [TMP Font Asset]
+- Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset   [TMP Font Asset]
+- Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset   [TMP Font Asset]

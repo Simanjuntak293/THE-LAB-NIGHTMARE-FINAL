@@ -1,0 +1,772 @@
+# Material Gedung Laboratorium Terpadu 2 - ITK
+
+newmtl ac_putih
+Ka 0.233 0.233 0.230
+Kd 0.930 0.930 0.920
+Ks 0.200 0.200 0.200
+Ns 30.0
+d 1.000
+illum 2
+
+newmtl acp_kuning
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.300
+Ns 60.0
+d 1.000
+illum 2
+map_Kd tekstur/acp_kuning.png
+
+newmtl aspal
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/aspal.png
+
+newmtl atap_metal
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.400 0.400 0.400
+Ns 60.0
+d 1.000
+illum 2
+map_Kd tekstur/atap_metal.png
+
+newmtl baja_abu
+Ka 0.138 0.142 0.150
+Kd 0.550 0.570 0.600
+Ks 0.300 0.300 0.300
+Ns 40.0
+d 1.000
+illum 2
+
+newmtl ban
+Ka 0.018 0.018 0.018
+Kd 0.070 0.070 0.070
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl batang
+Ka 0.090 0.065 0.045
+Kd 0.360 0.260 0.180
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl beton
+Ka 0.195 0.195 0.190
+Kd 0.780 0.780 0.760
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/beton.png
+
+newmtl bolder_hitam
+Ka 0.028 0.030 0.025
+Kd 0.110 0.120 0.100
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl bolder_kuning
+Ka 0.237 0.210 0.025
+Kd 0.950 0.840 0.100
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl botol_coklat
+Ka 0.105 0.060 0.025
+Kd 0.420 0.240 0.100
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl botol_putih
+Ka 0.230 0.235 0.237
+Kd 0.920 0.940 0.950
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl busa_hitam
+Ka 0.020 0.020 0.022
+Kd 0.080 0.080 0.090
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl cat_merah
+Ka 0.200 0.018 0.015
+Kd 0.800 0.070 0.060
+Ks 0.500 0.500 0.500
+Ns 90.0
+d 1.000
+illum 2
+
+newmtl cermin
+Ka 0.200 0.210 0.215
+Kd 0.800 0.840 0.860
+Ks 0.950 0.950 0.950
+Ns 250.0
+d 1.000
+illum 2
+
+newmtl daun
+Ka 0.050 0.105 0.040
+Kd 0.200 0.420 0.160
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl daun_muda
+Ka 0.080 0.138 0.050
+Kd 0.320 0.550 0.200
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl dinding_dalam
+Ka 0.240 0.240 0.237
+Kd 0.960 0.960 0.950
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl epoxy
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.550 0.550 0.550
+Ns 140.0
+d 1.000
+illum 2
+map_Kd tekstur/epoxy.png
+
+newmtl garis_denah
+Ka 0.138 0.140 0.145
+Kd 0.550 0.560 0.580
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl grill
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/grill.png
+
+newmtl grill_ac
+Ka 0.215 0.215 0.212
+Kd 0.860 0.860 0.850
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl helm_tosca
+Ka 0.050 0.175 0.175
+Kd 0.200 0.700 0.700
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl jaring_hitam
+Ka 0.035 0.035 0.037
+Kd 0.140 0.140 0.150
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kabel_biru
+Ka 0.050 0.113 0.212
+Kd 0.200 0.450 0.850
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kabinet_abu
+Ka 0.155 0.163 0.165
+Kd 0.620 0.650 0.660
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kabinet_pintu
+Ka 0.175 0.182 0.185
+Kd 0.700 0.730 0.740
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kabinet_putih
+Ka 0.230 0.230 0.225
+Kd 0.920 0.920 0.900
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kaca
+Ka 0.138 0.170 0.185
+Kd 0.550 0.680 0.740
+Ks 0.700 0.700 0.700
+Ns 160.0
+d 0.350
+illum 2
+
+newmtl kaca_es
+Ka 0.205 0.215 0.220
+Kd 0.820 0.860 0.880
+Ks 0.400 0.400 0.400
+Ns 80.0
+d 0.750
+illum 2
+
+newmtl kaca_gelap
+Ka 0.040 0.050 0.060
+Kd 0.160 0.200 0.240
+Ks 0.700 0.700 0.700
+Ns 160.0
+d 1.000
+illum 2
+
+newmtl kain_biru
+Ka 0.040 0.065 0.120
+Kd 0.160 0.260 0.480
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl karpet
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/karpet.png
+
+newmtl kayu_muda
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/kayu_muda.png
+
+newmtl kayu_palet
+Ka 0.150 0.113 0.075
+Kd 0.600 0.450 0.300
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kayu_pintu
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ns 30.0
+d 1.000
+illum 2
+map_Kd tekstur/kayu_pintu.png
+
+newmtl keramik_dinding
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.300 0.300 0.300
+Ns 70.0
+d 1.000
+illum 2
+map_Kd tekstur/keramik_dinding.png
+
+newmtl keramik_lantai
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.300 0.300 0.300
+Ns 70.0
+d 1.000
+illum 2
+map_Kd tekstur/keramik_lantai.png
+
+newmtl kertas
+Ka 0.242 0.242 0.240
+Kd 0.970 0.970 0.960
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kerucut_oranye
+Ka 0.245 0.100 0.025
+Kd 0.980 0.400 0.100
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kipas_gelap
+Ka 0.055 0.058 0.060
+Kd 0.220 0.230 0.240
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl kolom_kuning
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.300 0.300 0.300
+Ns 50.0
+d 1.000
+illum 2
+map_Kd tekstur/acp_kuning.png
+
+newmtl kulkas_putih
+Ka 0.237 0.237 0.237
+Kd 0.950 0.950 0.950
+Ks 0.400 0.400 0.400
+Ns 70.0
+d 1.000
+illum 2
+
+newmtl kursi_hitam
+Ka 0.033 0.033 0.035
+Kd 0.130 0.130 0.140
+Ks 0.200 0.200 0.200
+Ns 30.0
+d 1.000
+illum 2
+
+newmtl kusen_putih
+Ka 0.233 0.235 0.237
+Kd 0.930 0.940 0.950
+Ks 0.300 0.300 0.300
+Ns 50.0
+d 1.000
+illum 2
+
+newmtl lampu
+Ka 0.250 0.247 0.233
+Kd 1.000 0.990 0.930
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl layar
+Ka 0.015 0.025 0.040
+Kd 0.060 0.100 0.160
+Ks 0.600 0.600 0.600
+Ns 150.0
+d 1.000
+illum 2
+
+newmtl layar_putih
+Ka 0.245 0.245 0.245
+Kd 0.980 0.980 0.980
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl led_biru
+Ka 0.050 0.125 0.250
+Kd 0.200 0.500 1.000
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl led_hijau
+Ka 0.050 0.225 0.075
+Kd 0.200 0.900 0.300
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl lisplang
+Ka 0.215 0.217 0.220
+Kd 0.860 0.870 0.880
+Ks 0.300 0.300 0.300
+Ns 40.0
+d 1.000
+illum 2
+
+newmtl logam_abu
+Ka 0.138 0.140 0.145
+Kd 0.550 0.560 0.580
+Ks 0.400 0.400 0.400
+Ns 60.0
+d 1.000
+illum 2
+
+newmtl logam_krom
+Ka 0.195 0.198 0.203
+Kd 0.780 0.790 0.810
+Ks 0.900 0.900 0.900
+Ns 180.0
+d 1.000
+illum 2
+
+newmtl logam_putih
+Ka 0.230 0.230 0.228
+Kd 0.920 0.920 0.910
+Ks 0.300 0.300 0.300
+Ns 40.0
+d 1.000
+illum 2
+
+newmtl loker_putih
+Ka 0.230 0.225 0.212
+Kd 0.920 0.900 0.850
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl marka_putih
+Ka 0.237 0.237 0.237
+Kd 0.950 0.950 0.950
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl meja_atas
+Ka 0.220 0.207 0.180
+Kd 0.880 0.830 0.720
+Ks 0.200 0.200 0.200
+Ns 40.0
+d 1.000
+illum 2
+
+newmtl meja_epoksi
+Ka 0.040 0.043 0.045
+Kd 0.160 0.170 0.180
+Ks 0.500 0.500 0.500
+Ns 90.0
+d 1.000
+illum 2
+
+newmtl meja_wastafel
+Ka 0.220 0.215 0.205
+Kd 0.880 0.860 0.820
+Ks 0.400 0.400 0.400
+Ns 80.0
+d 1.000
+illum 2
+
+newmtl mobil_abu
+Ka 0.113 0.115 0.120
+Kd 0.450 0.460 0.480
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl mobil_hijau
+Ka 0.138 0.195 0.062
+Kd 0.550 0.780 0.250
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl mobil_putih
+Ka 0.230 0.230 0.233
+Kd 0.920 0.920 0.930
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl motor_biru
+Ka 0.025 0.062 0.175
+Kd 0.100 0.250 0.700
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl motor_hitam
+Ka 0.020 0.020 0.022
+Kd 0.080 0.080 0.090
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl motor_merah
+Ka 0.180 0.020 0.020
+Kd 0.720 0.080 0.080
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl motor_putih
+Ka 0.230 0.230 0.230
+Kd 0.920 0.920 0.920
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl papan_kuning
+Ka 0.245 0.200 0.030
+Kd 0.980 0.800 0.120
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl papan_tulis
+Ka 0.245 0.247 0.247
+Kd 0.980 0.990 0.990
+Ks 0.500 0.500 0.500
+Ns 100.0
+d 1.000
+illum 2
+
+newmtl partisi_putih
+Ka 0.233 0.233 0.230
+Kd 0.930 0.930 0.920
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl partisi_toilet
+Ka 0.225 0.215 0.190
+Kd 0.900 0.860 0.760
+Ks 0.200 0.200 0.200
+Ns 40.0
+d 1.000
+illum 2
+
+newmtl paving
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/paving.png
+
+newmtl pintu_kisi
+Ka 0.237 0.237 0.237
+Kd 0.950 0.950 0.950
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl plafon
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/plafon.png
+
+newmtl plastik_hitam
+Ka 0.025 0.025 0.028
+Kd 0.100 0.100 0.110
+Ks 0.300 0.300 0.300
+Ns 50.0
+d 1.000
+illum 2
+
+newmtl plester_putih
+Ka 0.237 0.237 0.233
+Kd 0.950 0.950 0.930
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/plester_putih.png
+
+newmtl pot_abu
+Ka 0.087 0.087 0.090
+Kd 0.350 0.350 0.360
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl rambu_biru
+Ka 0.025 0.075 0.163
+Kd 0.100 0.300 0.650
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl rambu_hijau
+Ka 0.013 0.150 0.070
+Kd 0.050 0.600 0.280
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl rambu_merah
+Ka 0.220 0.030 0.030
+Kd 0.880 0.120 0.120
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl rangka_gelap
+Ka 0.050 0.052 0.055
+Kd 0.200 0.210 0.220
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl rumput
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/rumput.png
+
+newmtl sabun
+Ka 0.237 0.212 0.138
+Kd 0.950 0.850 0.550
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl sanitair
+Ka 0.242 0.242 0.242
+Kd 0.970 0.970 0.970
+Ks 0.600 0.600 0.600
+Ns 120.0
+d 1.000
+illum 2
+
+newmtl sanitair_dudukan
+Ka 0.235 0.235 0.235
+Kd 0.940 0.940 0.940
+Ks 0.500 0.500 0.500
+Ns 100.0
+d 1.000
+illum 2
+
+newmtl screen_ornamen
+Ka 0.140 0.145 0.150
+Kd 0.560 0.580 0.600
+Ks 0.300 0.300 0.300
+Ns 40.0
+d 1.000
+illum 2
+
+newmtl sirip_abu
+Ka 0.155 0.158 0.165
+Kd 0.620 0.630 0.660
+Ks 0.300 0.300 0.300
+Ns 40.0
+d 1.000
+illum 2
+
+newmtl sirip_coklat
+Ka 0.113 0.075 0.055
+Kd 0.450 0.300 0.220
+Ks 0.150 0.150 0.150
+Ns 30.0
+d 1.000
+illum 2
+
+newmtl stainless
+Ka 0.185 0.188 0.193
+Kd 0.740 0.750 0.770
+Ks 0.900 0.900 0.900
+Ns 180.0
+d 1.000
+illum 2
+
+newmtl talud
+Ka 0.200 0.198 0.190
+Kd 0.800 0.790 0.760
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/talud.png
+
+newmtl tanah
+Ka 0.250 0.250 0.250
+Kd 1.000 1.000 1.000
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+map_Kd tekstur/tanah.png
+
+newmtl tirai
+Ka 0.215 0.217 0.215
+Kd 0.860 0.870 0.860
+Ks 0.080 0.080 0.080
+Ns 16.0
+d 1.000
+illum 2
+
+newmtl tong_hijau
+Ka 0.025 0.090 0.050
+Kd 0.100 0.360 0.200
+Ks 0.200 0.200 0.200
+Ns 30.0
+d 1.000
+illum 2
+
+newmtl tong_merah
+Ka 0.215 0.025 0.035
+Kd 0.860 0.100 0.140
+Ks 0.300 0.300 0.300
+Ns 40.0
+d 1.000
+illum 2
+
+newmtl vinyl_kayu
+Ka 0.237 0.237 0.237
+Kd 0.950 0.950 0.950
+Ks 0.200 0.200 0.200
+Ns 40.0
+d 1.000
+illum 2
+map_Kd tekstur/kayu_muda.png

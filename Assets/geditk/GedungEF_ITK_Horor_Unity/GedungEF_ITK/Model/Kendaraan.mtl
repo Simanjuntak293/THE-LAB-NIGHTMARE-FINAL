@@ -1,0 +1,243 @@
+newmtl Cat_Mobil
+Ka 0.1 0.1 0.1
+Kd 0.920 0.920 0.910
+Ks 0.2 0.2 0.2
+Ns 186
+d 1.0
+illum 2
+
+newmtl Cat_Motor
+Ka 0.1 0.1 0.1
+Kd 0.070 0.070 0.080
+Ks 0.2 0.2 0.2
+Ns 186
+d 1.0
+illum 2
+
+newmtl Kaca_Mobil
+Ka 0.1 0.1 0.1
+Kd 0.050 0.070 0.090
+Ks 0.2 0.2 0.2
+Ns 204
+d 0.72
+illum 2
+
+newmtl Kaca_Visor
+Ka 0.1 0.1 0.1
+Kd 0.100 0.120 0.140
+Ks 0.2 0.2 0.2
+Ns 204
+d 0.5
+illum 2
+
+newmtl Karet_Hitam
+Ka 0.1 0.1 0.1
+Kd 0.035 0.035 0.037
+Ks 0.2 0.2 0.2
+Ns 60
+d 1.0
+illum 2
+
+newmtl Bawah_Mobil
+Ka 0.1 0.1 0.1
+Kd 0.040 0.040 0.045
+Ks 0.2 0.2 0.2
+Ns 30
+d 1.0
+illum 2
+
+newmtl Trim_Hitam
+Ka 0.1 0.1 0.1
+Kd 0.015 0.015 0.018
+Ks 0.2 0.2 0.2
+Ns 190
+d 1.0
+illum 2
+
+newmtl Velg
+Ka 0.1 0.1 0.1
+Kd 0.740 0.750 0.770
+Ks 0.2 0.2 0.2
+Ns 180
+d 1.0
+illum 2
+
+newmtl Velg_Gelap
+Ka 0.1 0.1 0.1
+Kd 0.120 0.120 0.130
+Ks 0.2 0.2 0.2
+Ns 130
+d 1.0
+illum 2
+
+newmtl Velg_Motor
+Ka 0.1 0.1 0.1
+Kd 0.060 0.060 0.065
+Ks 0.2 0.2 0.2
+Ns 160
+d 1.0
+illum 2
+
+newmtl Rem_Cakram
+Ka 0.1 0.1 0.1
+Kd 0.600 0.600 0.620
+Ks 0.2 0.2 0.2
+Ns 130
+d 1.0
+illum 2
+
+newmtl Kaliper
+Ka 0.1 0.1 0.1
+Kd 0.780 0.100 0.070
+Ks 0.2 0.2 0.2
+Ns 140
+d 1.0
+illum 2
+
+newmtl Lampu_Depan
+Ka 0.1 0.1 0.1
+Kd 0.920 0.930 0.960
+Ks 0.2 0.2 0.2
+Ns 204
+d 1.0
+illum 2
+
+newmtl Lampu_Belakang
+Ka 0.1 0.1 0.1
+Kd 0.620 0.030 0.030
+Ks 0.2 0.2 0.2
+Ns 200
+d 1.0
+illum 2
+
+newmtl Sein
+Ka 0.1 0.1 0.1
+Kd 0.980 0.550 0.060
+Ks 0.2 0.2 0.2
+Ns 200
+d 1.0
+illum 2
+
+newmtl Krom
+Ka 0.1 0.1 0.1
+Kd 0.880 0.890 0.910
+Ks 0.2 0.2 0.2
+Ns 204
+d 1.0
+illum 2
+
+newmtl Interior_Gelap
+Ka 0.1 0.1 0.1
+Kd 0.100 0.100 0.110
+Ks 0.2 0.2 0.2
+Ns 40
+d 1.0
+illum 2
+
+newmtl Plat_Mobil
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 90
+d 1.0
+illum 2
+map_Kd plat_mobil.png
+
+newmtl Plat_Motor
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 90
+d 1.0
+illum 2
+map_Kd plat_motor.png
+
+newmtl Gril
+Ka 0.1 0.1 0.1
+Kd 1.000 1.000 1.000
+Ks 0.2 0.2 0.2
+Ns 110
+d 1.0
+illum 2
+map_Kd gril.png
+
+newmtl Mesin
+Ka 0.1 0.1 0.1
+Kd 0.330 0.330 0.350
+Ks 0.2 0.2 0.2
+Ns 120
+d 1.0
+illum 2
+
+newmtl Rangka
+Ka 0.1 0.1 0.1
+Kd 0.680 0.690 0.710
+Ks 0.2 0.2 0.2
+Ns 140
+d 1.0
+illum 2
+
+newmtl Garpu
+Ka 0.1 0.1 0.1
+Kd 0.820 0.620 0.180
+Ks 0.2 0.2 0.2
+Ns 180
+d 1.0
+illum 2
+
+newmtl Knalpot
+Ka 0.1 0.1 0.1
+Kd 0.100 0.100 0.110
+Ks 0.2 0.2 0.2
+Ns 150
+d 1.0
+illum 2
+
+newmtl Jok
+Ka 0.1 0.1 0.1
+Kd 0.045 0.045 0.050
+Ks 0.2 0.2 0.2
+Ns 80
+d 1.0
+illum 2
+
+newmtl Rantai
+Ka 0.1 0.1 0.1
+Kd 0.300 0.300 0.310
+Ks 0.2 0.2 0.2
+Ns 110
+d 1.0
+illum 2
+
+newmtl Instrumen
+Ka 0.1 0.1 0.1
+Kd 0.020 0.030 0.040
+Ks 0.2 0.2 0.2
+Ns 200
+d 1.0
+illum 2
+
+newmtl Plastik_Hitam
+Ka 0.1 0.1 0.1
+Kd 0.060 0.060 0.070
+Ks 0.2 0.2 0.2
+Ns 110
+d 1.0
+illum 2
+
+newmtl Cermin
+Ka 0.1 0.1 0.1
+Kd 0.800 0.860 0.900
+Ks 0.2 0.2 0.2
+Ns 204
+d 1.0
+illum 2
+
+newmtl Penanda
+Ka 0.1 0.1 0.1
+Kd 1.000 0.000 1.000
+Ks 0.2 0.2 0.2
+Ns 50
+d 0.0
+illum 2
+

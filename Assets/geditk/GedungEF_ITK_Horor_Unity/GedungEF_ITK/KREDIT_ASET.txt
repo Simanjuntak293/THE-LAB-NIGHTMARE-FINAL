@@ -1,0 +1,16 @@
+KREDIT ASET - paket GedungEF_ITK (The Lab Nightmare)
+=====================================================
+
+1) Model kertas catatan (Model/paper.obj)
+   "Paper" by Rosanna Faulkner
+   Sumber  : Sketchfab (salin link halaman model dari browser)
+   Lisensi : Creative Commons Attribution 4.0 (CC BY 4.0)
+             https://creativecommons.org/licenses/by/4.0/
+   File OBJ dipakai APA ADANYA (tidak diubah, md5 2d1f4e0ed8b648ea7d240927501d7047).
+   Di Unity hanya diatur lewat Transform (skala ±0.036 agar seukuran kertas asli, posisi di meja)
+   dan diberi material putih polos.
+
+2) Gedung E & F ITK, parkiran, kendaraan, satpam, loker, pistol, bangku panjang, pos satpam,
+   dan semua teks catatan cerita:
+   dibuat secara prosedural dengan script Python (folder Generator~) dengan bantuan AI (Claude, Anthropic).
+   Tidak diunduh dari internet.

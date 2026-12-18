@@ -1,0 +1,168 @@
+GEDUNG E & GEDUNG F - INSTITUT TEKNOLOGI KALIMANTAN
+Model 3D (.obj) 3 lantai + interior + item interaktif + animasi pintu untuk Unity
+================================================================================
+
+ISI FOLDER
+  Model/     GedungEF_ITK.obj + .mtl  (kedua gedung + halaman parkir, satu file)
+             Mobil_Hatchback.obj, Mobil_MPV.obj, Motor_Sport.obj + Kendaraan.mtl  (kendaraan terpisah)
+             tekstur .png (aspal, paving, beton, rumput, daun + normal map, cat marka, panah, plat nomor, dll.)
+             Satpam.obj, Loker.obj, Pistol.obj, BangkuPanjang.obj, PosSatpam.obj + Horor.mtl (Mode Horor)
+             TataLetakHoror.json (posisi loker, rute patroli satpam, bangku, pos satpam)
+  Scripts/   PemainFPS, MotorKendaraan, MobilParkir, PintuInteraktif, ItemInteraktif, TurKamera,
+             PengaturLampu, Masukan
+  Scripts/Horor/  SatpamGerakHalus, LokerAnimasi, InteraksiGedungEF, SatpamTerdekat, LampuBerkedip, CariObjek
+  Editor/    GedungESetup (menu sekali klik), GedungEFHoror (Mode Horor), GedungEMaterialFix (material otomatis),
+             GantiKendaraan (ganti mobil/motor dengan prefab sendiri)
+  Preview/   gambar render dari model ini
+  Generator~/ script Python pembuat model (diabaikan Unity karena berakhiran ~)
+
+PENTING: file .obj hanya menyimpan bentuk 3D (tidak bisa menyimpan animasi).
+Animasi buka-tutup pintu dan item interaktif dijalankan oleh script di folder Scripts.
+Setiap daun pintu sudah dipisah menjadi objek sendiri di dalam .obj supaya bisa digerakkan.
+
+CARA PAKAI (Unity 2021 / 2022 / Unity 6, Built-in atau URP)
+  1. Salin SELURUH folder "GedungEF_ITK" ke dalam folder Assets proyek Unity.
+  2. Tunggu Unity selesai impor & kompilasi (file OBJ besar, bisa 1-2 menit).
+  3. Buka scene kosong, klik menu atas:  Gedung E & F ITK > Siapkan Scene
+  4. Tekan Play. Pemain muncul di jalan setapak taman, menghadap halaman parkir.
+     Gedung E di kiri, Gedung F di kanan (saling berhadapan).
+
+================================================================================
+MODE HOROR - UNTUK GAME "THE LAB NIGHTMARE"
+================================================================================
+Gedung E & F dipasang LANGSUNG ke scene game kamu dan memakai script game kamu sendiri
+(SatpamAI, HidingLocker, ItemSenjataEnding, MobilEnding, KursiEnding, TeleportDoor).
+Script game kamu TIDAK diubah, dan paket ini tidak memanggil nama kelasnya secara langsung,
+jadi tidak ada bentrok nama (semua script paket ini ada di namespace GedungE).
+
+PENTING SEBELUM MENYALIN: di dalam Assets hanya boleh ada SATU folder GedungEF_ITK.
+  Kalau versi lama masih ada (mis. Assets/Models/GedungEF_ITK_Unity_1/GedungEF_ITK), tutup Unity,
+  lalu salin folder GedungEF_ITK yang baru KE TEMPAT YANG SAMA dan pilih "Replace". Jangan membuat
+  salinan kedua di tempat lain (itu yang dulu membuat error CS0101 / Safe Mode).
+
+CARA PAKAI
+  1. Buka scene game kamu (Assets/Scenes/game.unity). Cadangkan dulu file scene-nya.
+  2. Menu atas: Gedung E & F ITK > Mode Horor (The Lab Nightmare)...
+  3. Jendela menampilkan script game yang terdeteksi (tanda centang). Pilih isi yang mau dipasang, klik PASANG.
+  4. Tunggu (membangun gedung + NavMesh bisa 1-3 menit). Muncul ringkasan. Tekan Ctrl+S, lalu Play.
+  Semua bisa dibatalkan dengan Ctrl+Z, atau tombol "Hapus Gedung E & F dari scene ini".
+
+YANG DIPASANG
+  Gedung E & F + parkiran   di area kosong di samping map kamu (posisi otomatis, tidak menimpa apa pun).
+                            Pemain, kamera, matahari, Canvas, GameManager kamu tidak disentuh.
+  Pintu "Pergi ke ITK"      semua TeleportDoor diarahkan ke depan Gedung E (Spawn_GedungEF).
+  Satpam (7)                satu per lantai Gedung E & F + satu di parkiran/pos satpam. Memakai SatpamAI kamu
+                            (pengaturan jarak pandang dll. disalin dari satpam yang sudah ada di scene).
+                            SatpamGerakHalus membuatnya tidak kaku: jalan santai saat patroli, jalan cepat saat
+                            mencari, lari saat mengejar; berbelok halus; berhenti & menoleh di tiap titik patroli;
+                            kaki/lengan bergerak sesuai langkah; membawa senter; suara langkah 3D; membuka pintu
+                            kelas yang dilewati dan sempat masuk memeriksa satu kelas di tiap sisi koridor.
+  Loker (12)                di dalam kelas, di samping pintu. Memakai HidingLocker kamu (teks HUD disalin dari
+                            loker yang sudah ada). Pintu loker membuka-menutup + bunyi engsel saat masuk/keluar.
+  Pistol                    di meja pos satpam (dekat pintu masuk parkiran) -> ItemSenjataEnding (DARK ENDING).
+  Mobil                     satu mobil parkir yang di depannya ada jalan lurus lalu dinding Gedung E
+                            -> MobilEnding (kecepatan diatur agar mobil berhenti tepat saat menabrak).
+                            Namanya diberi akhiran _ENDING (lihat Hierarchy > GedungEF_ITK_Horor > Kendaraan).
+  Bangku panjang (2)        di lobi Gedung E & F -> KursiEnding (BAD ENDING KOCAK GAMING).
+  Lampu gedung              mati di awal (suasana horor). Nyalakan lewat saklar di dalam kelas (Tekan E).
+                            Lampu neon pos satpam berkedip, monitor CCTV menyala.
+  Pintu kelas/toilet/pos    "Tekan E buka pintu" / "Tekan E tutup pintu" (memakai teks HUD "Tekan E Buka Pintu").
+  Detak jantung             SatpamTerdekat mengisi StaminaDetakJantung.posisiSatpam dengan satpam terdekat.
+  NavMesh                   dibuat otomatis (paket AI Navigation). Kalau gedung dipindah, klik
+                            "Bake ulang NavMesh Gedung E & F" di jendela Mode Horor.
+
+MODEL SATPAM SENDIRI
+  Di jendela Mode Horor isi "Model satpam sendiri" dengan prefab kamu (mis. SkelMesh_Bodyguard_03).
+  - punya Animator + controller dengan parameter float "Speed": diisi otomatis dengan kecepatan jalan.
+  - humanoid tanpa controller: kaki & lengan digerakkan lewat otot humanoid (tidak T-pose).
+
+JIKA ADA MASALAH (MODE HOROR)
+  - Satpam diam / error "SetDestination ... NavMesh": klik "Bake ulang NavMesh". Pastikan paket AI Navigation
+    terpasang (Window > Package Manager > Unity Registry > AI Navigation).
+  - Satpam tidak pernah melihat pemain: periksa Obstacle Mask di SatpamAI. Layer pemain tidak boleh ikut di
+    dalam Obstacle Mask (kalau ikut, badan pemain sendiri dianggap tembok).
+  - Duduk di bangku / posisi sopir terlalu tinggi atau rendah: geser objek Titik_Duduk / Titik_Sopir (sumbu Y).
+  - Terlalu sulit: matikan beberapa satpam di Hierarchy > GedungEF_ITK_Horor > Horor > Satpam.
+
+================================================================================
+KONTROL (scene contoh "Siapkan Scene", bukan Mode Horor)
+  WASD / panah  jalan     Shift  lari     Spasi  lompat     Mouse  lihat sekeliling
+  E             interaksi (lihat tabel di bawah)
+  T             tur kamera otomatis (Gedung E -> terbang di atas parkiran -> Gedung F)
+  L             semua lampu nyala / mati
+  H             sembunyikan bantuan     Esc  lepas kursor
+
+YANG BISA DIINTERAKSI (arahkan titik tengah layar ke benda, jarak <= 3 m)
+  Pintu kelas, pintu toilet, pintu bilik WC  "Tekan E buka pintu"  /  "Tekan E tutup pintu"
+       -> animasi berputar di engsel, selalu membuka menjauhi pemain, pintu ganda kelas ikut berpasangan
+  Pintu kaca lobi                            -> bergeser otomatis saat pemain mendekat
+  Saklar lampu (di dinding dekat pintu kelas) "Tekan E nyalakan lampu" / "Tekan E matikan lampu"
+  Keran wastafel toilet                       "Tekan E nyalakan keran" / "Tekan E matikan keran"  (air mengalir)
+  Dispenser galon di koridor                  "Tekan E ambil air minum" (air mengalir 2,5 detik)
+  Proyektor (di tiang) atau layarnya          "Tekan E nyalakan proyektor" -> layar menampilkan slide + sorot cahaya
+  Kursi mahasiswa / kursi dosen               "Tekan E duduk"  ->  "Tekan E berdiri"
+  Motor di parkiran                           "Tekan E naik motor"  (mobil hanya pajangan, tidak bisa dinaiki)
+
+NAIK MOTOR
+  W gas      S rem / mundur      A / D belok      Spasi rem      Shift gas penuh
+  V ganti kamera (orang ketiga / orang pertama)    F lampu depan
+  R tegakkan motor (kalau tersangkut / terguling)  E turun dari motor (pelankan dulu)
+  Animasi: standar samping naik saat dinaiki dan turun saat diparkir, motor miring ke sisi
+  standar waktu parkir, miring saat menikung, roda berputar sesuai kecepatan, setang ikut
+  berbelok, lampu depan, suara mesin (dibuat dari kode, tidak perlu file audio),
+  speedometer km/jam di pojok kanan bawah. Kecepatan maksimal +-60 km/jam (bisa diubah di
+  komponen MotorKendaraan > Kecepatan Maks).
+
+TATA LETAK
+  Gedung E dan Gedung F saling berhadapan (pintu masuk segaris), dipisah halaman parkir.
+  Halaman parkir mengikuti gambar referensi (Parking-Area-Tex) 1:1, skala 1 petak mobil = 2,7 m:
+  - baris atas 9 petak tegak lurus: 6 petak mobil (dengan penahan roda kuning-hitam) dan
+    3 petak di tengah dibagi jadi parkir motor (2 baris x 3 motor per petak)
+  - jalur sirkulasi lebar di tengah, 2 blok 3 petak di kiri-bawah dan kanan-bawah
+  - median beton berujung bulat di pintu masuk, panah lurus (keluar) dan panah belok (masuk)
+    yang bentuknya diambil langsung dari gambar referensi
+  - aspal bertekstur butiran + normal map, cat marka yang sedikit aus, noda oli di petak
+  - 9 mobil (hatchback & MPV, warna bervariasi) + 14 motor sport
+  - lampu parkir 8 m, pohon peneduh, rambu P, kanstin beton, taman + pagar tanaman,
+    jalan setapak ke jalur pejalan kaki yang menghubungkan pintu Gedung E dan F
+  (ubah jarak lewat JARAK_DEPAN di Generator~/gedung_ef.py lalu jalankan bangun_semua.py)
+
+PAKAI MODEL MOBIL/MOTOR SENDIRI
+  Kalau sudah punya prefab mobil/motor (mis. dari Asset Store), buka menu
+  Gedung E & F ITK > Ganti Model Kendaraan dengan Prefab Sendiri..., pilih prefabnya, klik Ganti.
+  Ukuran disamakan otomatis, posisi parkir tetap, motor pengganti tetap bisa dinaiki.
+  Roda/setang prefab dicari dari nama objek (wheel/front/rear, handle/steer/fork).
+
+ISI GEDUNG (tata ruang mengikuti denah jalur evakuasi Gedung F)
+  Eksterior : dinding ACP abu miring, blok ACP tosca "GEDUNG E"/"GEDUNG F" + huruf timbul, kanopi
+              tosca + kolom putih, teras + tangga + ramp, sisi samping putih dengan jendela + AC
+              outdoor, kaca tirai belakang, atap + skylight + tangki air.
+  Lantai 1-2: 6 ruang kelas (x01-x06)      Lantai 3: 7 ruang kelas (x01-x07)
+  Tiap kelas: kursi kuliah (E: kursi biru, F: kursi lipat hitam berpapan putih), 2 papan tulis,
+              layar proyektor + proyektor di tiang, meja dosen + kursi merah + laptop, AC, speaker,
+              tempat sampah, lampu panel, pintu ganda kayu + boven kaca tosca + papan nomor ruang.
+  Toilet    : 2 blok di tiap lantai (dekat tangga depan & belakang), masing-masing
+              TOILET PRIA ("Toilet Mahasiswa"): 3 urinal + sekat, bilik kloset duduk + bilik kloset jongkok,
+                                                 wastafel ganda granit hitam + cermin + tanaman
+              TOILET WANITA ("Toilet Mahasiswi"): 3 bilik (1 kloset duduk, 2 kloset jongkok + ember biru),
+                                                 wastafel ganda + cermin
+              Dinding travertine krem, aksen mozaik di bilik, lantai keramik abu.
+  Koridor   : atrium 3 lantai dengan skylight rangka baja, railing stainless, lantai motif belah
+              ketupat, APAR + tanda segitiga, EXIT, bangku, dispenser galon, tempat sampah kuning.
+  Tangga    : 2 tangga (depan & belakang), anak tangga granit gelap + railing stainless.
+  Ukuran    : tiap gedung 30 m x 48 m, tinggi lantai 4,2 m.
+
+JIKA ADA MASALAH
+  - Material pink: pastikan Editor/GedungEMaterialFix.cs ikut tersalin, lalu klik kanan
+    Model/GedungEF_ITK.obj > Reimport, lalu jalankan "Siapkan Scene" lagi.
+  - Interior gelap: naikkan intensitas lampu di objek "Lampu_Interior", atau
+    Window > Rendering > Lighting > Generate Lighting.
+  - FPS rendah: matikan sebagian lampu di "Lampu_Interior" (ada 116 lampu titik).
+  - Proyek memakai Input System baru: sudah didukung otomatis.
+  - Motor tersangkut di kanstin/terguling: tekan R.
+  - Garis marka berkedip dari jauh: naikkan Near Clip kamera (Pemain > Kamera) ke 0.1-0.2.
+
+CATATAN
+  Dimensi diperkirakan dari foto dan denah evakuasi (bukan gambar kerja/as-built).
+  Gedung E dibuat kembar dengan Gedung F (desainnya sama di foto), beda huruf dan jenis kursi.
+  Mobil dan motor adalah model generik buatan sendiri (bukan merek tertentu).
